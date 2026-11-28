@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-11-28T01:06:01.090126+00:00",
+  "last_run_utc": "2026-11-28T15:05:38.071124+00:00",
   "seen": {
     "4495000653": {
       "status": "no_description",
@@ -375,6 +375,54 @@
       "status": "rejected_5",
       "date": "2026-11-28",
       "title": "Customer Support Team Lead"
+    },
+    "4433229771": {
+      "status": "rejected_4",
+      "date": "2026-11-28",
+      "title": "DRSC Assurance - GRC, Application Management System (AMS) - Consultant / Senior Consultant",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4493879848": {
+      "status": "rejected_5",
+      "date": "2026-11-28",
+      "title": "Asset & Maintenance Systems Engineer",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4488093765": {
+      "status": "rejected_5",
+      "date": "2026-11-28",
+      "title": "Business Operations Manager, Data Centre Group Asia Pacific",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4453055637": {
+      "status": "rejected_5",
+      "date": "2026-11-28",
+      "title": "Master Data Specialist",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4469449795": {
+      "status": "rejected_3",
+      "date": "2026-11-28",
+      "title": "Trust & Safety Associate (Japanese Speaker)",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4477311571": {
+      "status": "rejected_3",
+      "date": "2026-11-28",
+      "title": "Enterprise Application Pre-sales Specialist",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
     }
   },
   "matched_jobs": [
