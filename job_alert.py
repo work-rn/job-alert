@@ -1,11 +1,12 @@
 """
-Daily AI-powered job alert (v10):
+Daily AI-powered job alert (v11):
 1. Discover direct company career portal openings in Malaysia via Google Reverse-Career Search
    (`apify/google-search-scraper` across Workday, Greenhouse, Lever, SmartRecruiters, SuccessFactors,
    and corporate `/careers` pages) using ITAM/SAM/HAM/CMDB/ServiceNow/Reconciliation/Audit keywords.
 2. Discover recent Malaysia LinkedIn openings (`mighty_monk/linkedin-jobs-scraper`) with agency/outsourcer
    exclusions and full job descriptions.
-3. Batch-evaluate all candidates in ONE Gemini API call with Google Search Grounding enabled to verify:
+3. Batch-evaluate all candidates in ONE Gemini API call (defaulting to Standard Mode for free-tier
+   reliability, with automatic fallback if Search Grounding hits 429/400) to verify:
    - Internal Enterprise IT Only (rejecting IT vendors, software houses, system integrators, agencies).
    - Employer Stability (checking recent news for major layoffs/retrenchments in the past 12-18 months).
    - CV alignment and tailored resume bullet generation.
@@ -83,7 +84,7 @@ DEFAULT_COMPANY_CRITERIA = (
     "1. Internal Enterprise IT Only: Must be an in-house / internal IT leadership or governance role inside a non-IT core business "
     "(e.g., banking/finance, insurance, energy/utilities, FMCG, manufacturing, healthcare, aviation, telecommunications, conglomerates, GLCs). "
     "Strictly reject IT vendors, software houses, system integrators, IT consultancies, BPOs, and recruitment/staffing agencies (cap score <= 4).\n"
-    "2. No Recent Major Layoffs: Use Google Search to check recent news (past 12-18 months) for the employer. "
+    "2. No Recent Major Layoffs: Check recent news (past 12-18 months) for the employer. "
     "If the company announced major layoffs, mass retrenchments, or severe restructuring, flag it in the AI Fit Note and cap score <= 5."
 )
 
@@ -112,6 +113,7 @@ DEFAULT_HOURS_BACK = int(_env("HOURS_BACK", "24"))
 MIN_MATCH_SCORE = int(_env("MIN_MATCH_SCORE", "7"))
 IGNORE_SEEN = _env("IGNORE_SEEN", "false").lower() in ("1", "true", "yes")
 GEMINI_MODEL = _env("GEMINI_MODEL", "gemini-3.8-flash")
+ENABLE_SEARCH_GROUNDING = _env("ENABLE_SEARCH_GROUNDING", "false").lower() in ("1", "true", "yes")
 FALLBACK_MODELS = ["gemini-3.8-flash", "gemini-3.5-flash-lite"]
 
 STATE_FILE = Path("seen_jobs.json")
@@ -200,7 +202,6 @@ def _infer_company_from_url(url: str, title: str) -> str:
         return sub.replace("-", " ").title()
     if any(ats in host for ats in ("greenhouse.io", "lever.co", "smartrecruiters.com")) and parts:
         return parts[0].replace("-", " ").title()
-    # Try extracting company from title patterns like "Role at Company" or "Role - Company"
     for sep in (" at ", " - ", " | "):
         if sep in title:
             tail = title.split(sep)[-1].strip()
@@ -264,7 +265,6 @@ def fetch_google_career_jobs(seen_ids: set[str], hours_back: int, max_slots: int
                 snippet = (res.get("description") or "").strip()
                 if not url or not title:
                     continue
-                # Skip generic aggregator hubs if any slipped through
                 if any(bad in url.lower() for bad in ("linkedin.com/jobs", "jobstreet.com", "indeed.com", "glassdoor.com")):
                     continue
 
@@ -296,7 +296,6 @@ def fetch_google_career_jobs(seen_ids: set[str], hours_back: int, max_slots: int
 
 
 def fetch_new_jobs(seen_ids: set[str], hours_back: int) -> list[dict]:
-    # Reserve up to half of MAX_JOBS for direct Google Career Site results, rest for LinkedIn
     career_cap = max(1, MAX_JOBS // 2) if GOOGLE_CAREER_QUERIES else 0
     career_candidates = fetch_google_career_jobs(seen_ids, hours_back, max_slots=career_cap)
     remaining_slots = max(0, MAX_JOBS - len(career_candidates))
@@ -389,21 +388,24 @@ def _call_gemini_with_grounding_and_retry(ai_client: genai.Client, prompt: str) 
             models_to_try.append(extra)
     last_err = None
 
+    use_grounding = ENABLE_SEARCH_GROUNDING
     grounding_tool = types.Tool(google_search=types.GoogleSearch())
 
     for model_name in models_to_try:
-        for attempt in range(1, 4):
+        for attempt in range(1, 3):
             try:
-                print(f"Calling Gemini ({model_name} + Google Search Grounding, attempt {attempt}/3)...")
+                mode_label = " + Google Search Grounding" if use_grounding else " (Standard Mode)"
+                print(f"Calling Gemini ({model_name}{mode_label}, attempt {attempt}/2)...")
+                cfg = types.GenerateContentConfig(
+                    tools=[grounding_tool] if use_grounding else None,
+                    response_mime_type="application/json",
+                    response_schema=BatchJobEvaluation,
+                    temperature=0.2,
+                )
                 response = ai_client.models.generate_content(
                     model=model_name,
                     contents=prompt,
-                    config=types.GenerateContentConfig(
-                        tools=[grounding_tool],
-                        response_mime_type="application/json",
-                        response_schema=BatchJobEvaluation,
-                        temperature=0.2,
-                    ),
+                    config=cfg,
                 )
                 return json.loads(response.text)
             except Exception as exc:
@@ -412,25 +414,14 @@ def _call_gemini_with_grounding_and_retry(ai_client: genai.Client, prompt: str) 
                 print(f"  -> {model_name} attempt {attempt} failed: {err_str[:220]}")
                 if "404" in err_str:
                     break
-                # If a specific model doesn't support Search Grounding + JSON schema together, retry without grounding tool
-                if "tool" in err_str.lower() or "grounding" in err_str.lower() or "400" in err_str:
-                    try:
-                        print(f"  -> Retrying {model_name} without Search Grounding tool...")
-                        response = ai_client.models.generate_content(
-                            model=model_name,
-                            contents=prompt,
-                            config=types.GenerateContentConfig(
-                                response_mime_type="application/json",
-                                response_schema=BatchJobEvaluation,
-                                temperature=0.2,
-                            ),
-                        )
-                        return json.loads(response.text)
-                    except Exception as inner_exc:
-                        last_err = inner_exc
-                wait_sec = 12 * attempt
-                print(f"  -> Waiting {wait_sec}s before retry...")
-                time.sleep(wait_sec)
+                if use_grounding and ("429" in err_str or "400" in err_str or "quota" in err_str.lower() or "grounding" in err_str.lower()):
+                    print("  -> Disabling Search Grounding tool due to quota/support limits and retrying...")
+                    use_grounding = False
+                    continue
+                if "429" in err_str:
+                    time.sleep(5)
+                    break
+                time.sleep(8 * attempt)
 
     raise RuntimeError(f"All Gemini models failed after retries. Last error: {last_err}")
 
@@ -464,7 +455,7 @@ def evaluate_jobs_with_ai(jobs: list[dict], cv_text: str, seen_map: dict) -> lis
         desc_text = (
             desc[:1500]
             if desc
-            else "[Unavailable — evaluate from Job Title, Company, URL, and Google Search company verification.]"
+            else "[Unavailable — evaluate from Job Title, Company, URL, and company verification.]"
         )
         job_blocks.append(
             f"""---
@@ -481,7 +472,7 @@ DESCRIPTION: {desc_text}"""
 Evaluate how well BOTH the role AND the employer match the candidate for EACH of the {len(job_blocks)} job postings below.
 Return an evaluation entry for EVERY single JOB_ID provided.
 
-MANDATORY EMPLOYER VETTING CRITERIA (Use Google Search to verify each company):
+MANDATORY EMPLOYER VETTING CRITERIA:
 {COMPANY_CRITERIA}
 
 ROLE & CV SCORING RULES:
@@ -489,7 +480,7 @@ ROLE & CV SCORING RULES:
   (a) The employer passes BOTH Employer Vetting Criteria above (Internal Enterprise IT inside a non-IT core business, AND no recent major layoffs/retrenchments), AND
   (b) The candidate's seniority, leadership scope, and core experience genuinely align (e.g., ITAM, SAM, HAM, CMDB Governance, Asset Discovery, ServiceNow, Licence Reconciliation, Audit Readiness, IT Service Delivery, IT Operations).
 - Set `is_match = false` and cap `score <= 4` if the employer is an IT consultancy, vendor, software house, outsourcer/BPO, or recruitment agency.
-- Set `is_match = false`, `layoff_flag = true`, and cap `score <= 5` if Google Search reveals recent major layoffs or mass retrenchments at the employer.
+- Set `is_match = false`, `layoff_flag = true`, and cap `score <= 5` if recent major layoffs or mass retrenchments occurred at the employer.
 - Score <= 5 for junior roles, pure sales/pre-sales quotas, or unrelated domains.
 - Only generate 3 tailored, metric-oriented resume bullet points for jobs scoring >= {MIN_MATCH_SCORE} (use [] for lower-scoring jobs).
 
@@ -723,7 +714,7 @@ def generate_dashboard(all_matches: list[dict], last_run_utc: str) -> None:
         <textarea id="cfgQueries" rows="3" onchange="saveConfig()">{escape(default_li_str)}</textarea>
       </div>
       <div class="field">
-        <label for="cfgCompanyCriteria">Employer Vetting Criteria (enforced by Gemini + Google Search)</label>
+        <label for="cfgCompanyCriteria">Employer Vetting Criteria (enforced by Gemini)</label>
         <textarea id="cfgCompanyCriteria" rows="3" onchange="saveConfig()">{escape(COMPANY_CRITERIA)}</textarea>
       </div>
       <div style="display:flex; justify-content:space-between; align-items:center; margin-top:10px;">
@@ -767,7 +758,7 @@ def generate_dashboard(all_matches: list[dict], last_run_utc: str) -> None:
     function loadConfig() {{
       let saved = {{}};
       try {{
-        saved = JSON.parse(localStorage.getItem("gh_job_radar_cfg_v10") || "{{}}");
+        saved = JSON.parse(localStorage.getItem("gh_job_radar_cfg_v11") || "{{}}");
       }} catch (e) {{}}
       const cfg = Object.assign({{}}, SERVER_DEFAULTS, saved);
       document.getElementById("cfgHoursBack").value = String(cfg.hours_back);
@@ -792,12 +783,12 @@ def generate_dashboard(all_matches: list[dict], last_run_utc: str) -> None:
         search_queries: document.getElementById("cfgQueries").value.trim(),
         company_criteria: document.getElementById("cfgCompanyCriteria").value.trim()
       }};
-      localStorage.setItem("gh_job_radar_cfg_v10", JSON.stringify(cfg));
+      localStorage.setItem("gh_job_radar_cfg_v11", JSON.stringify(cfg));
       return cfg;
     }}
 
     function resetConfig() {{
-      localStorage.removeItem("gh_job_radar_cfg_v10");
+      localStorage.removeItem("gh_job_radar_cfg_v11");
       loadConfig();
     }}
 
@@ -908,7 +899,7 @@ def generate_dashboard(all_matches: list[dict], last_run_utc: str) -> None:
         );
 
         if (!dispatchRes.ok) {{
-          throw new Error(`GitHub API error (${{dispatchRes.status}}). Ensure job_alert.yml has the v10 inputs.`);
+          throw new Error(`GitHub API error (${{dispatchRes.status}}). Ensure job_alert.yml has the v11 inputs.`);
         }}
 
         setBanner("Workflow queued! Polling status every 10s (usually takes 60-90s)...");
