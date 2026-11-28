@@ -1,34 +1,43 @@
-name: Daily AI Job Alert
+name: AI Job Radar
 
 on:
   schedule:
-    - cron: '0 0 * * *' # Runs daily at 08:00 AM MYT (00:00 UTC)
+    # Runs daily at 01:00 UTC (09:00 AM Malaysia Time / SGT)
+    - cron: "0 1 * * *"
   workflow_dispatch:
     inputs:
       hours_back:
-        description: 'Hours back to scan (e.g., 24 for daily, 168 for 7 days)'
+        description: "Hours back to scan (e.g., 24 for daily, 168 for 7 days)"
         required: false
-        default: '24'
+        default: "24"
       ignore_seen:
-        description: 'Re-evaluate already seen jobs? (true/false)'
+        description: "Re-evaluate already seen jobs? (true/false)"
         required: false
-        default: 'false'
+        default: "false"
       max_jobs:
-        description: 'Max jobs to evaluate (1-50)'
+        description: "Max total jobs to evaluate (1-50)"
         required: false
-        default: '15'
+        default: "15"
       min_match_score:
-        description: 'Minimum AI match score (1-10)'
+        description: "Minimum AI match score (1-10)"
         required: false
-        default: '7'
+        default: "7"
       search_location:
-        description: 'Target location'
+        description: "Target location"
         required: false
-        default: 'Malaysia'
+        default: "Malaysia"
+      google_career_queries:
+        description: "Google reverse-career portal queries (optional)"
+        required: false
+        default: ""
       search_queries:
-        description: 'Custom search queries (comma or newline separated, optional)'
+        description: "Custom LinkedIn search queries (optional)"
         required: false
-        default: ''
+        default: ""
+      company_criteria:
+        description: "Employer vetting criteria (optional)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -36,6 +45,7 @@ permissions:
 jobs:
   scan-jobs:
     runs-on: ubuntu-latest
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -43,12 +53,14 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: "3.11"
 
       - name: Install dependencies
-        run: pip install apify-client google-genai pydantic
+        run: |
+          python -m pip install --upgrade pip
+          pip install apify-client google-genai pydantic
 
-      - name: Run job alert
+      - name: Run AI Job Radar
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -56,12 +68,14 @@ jobs:
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
           CV_TEXT: ${{ secrets.CV_TEXT }}
-          HOURS_BACK: ${{ inputs.hours_back || vars.HOURS_BACK || '24' }}
-          IGNORE_SEEN: ${{ inputs.ignore_seen || vars.IGNORE_SEEN || 'false' }}
-          MAX_JOBS: ${{ inputs.max_jobs || vars.MAX_JOBS || '15' }}
-          MIN_MATCH_SCORE: ${{ inputs.min_match_score || vars.MIN_MATCH_SCORE || '7' }}
-          SEARCH_LOCATION: ${{ inputs.search_location || vars.SEARCH_LOCATION || 'Malaysia' }}
-          SEARCH_QUERIES: ${{ inputs.search_queries || vars.SEARCH_QUERIES || '' }}
+          HOURS_BACK: ${{ github.event.inputs.hours_back || vars.HOURS_BACK }}
+          IGNORE_SEEN: ${{ github.event.inputs.ignore_seen || 'false' }}
+          MAX_JOBS: ${{ github.event.inputs.max_jobs || vars.MAX_JOBS }}
+          MIN_MATCH_SCORE: ${{ github.event.inputs.min_match_score || vars.MIN_MATCH_SCORE }}
+          SEARCH_LOCATION: ${{ github.event.inputs.search_location || vars.SEARCH_LOCATION }}
+          GOOGLE_CAREER_QUERIES: ${{ github.event.inputs.google_career_queries || vars.GOOGLE_CAREER_QUERIES }}
+          SEARCH_QUERIES: ${{ github.event.inputs.search_queries || vars.SEARCH_QUERIES }}
+          COMPANY_CRITERIA: ${{ github.event.inputs.company_criteria || vars.COMPANY_CRITERIA }}
         run: python job_alert.py
 
       - name: Commit updated state and dashboard
@@ -69,5 +83,9 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add seen_jobs.json docs/index.html
-          git diff --staged --quiet || git commit -m "chore: update job radar matches and dashboard"
-          git push
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update job matches and dashboard"
+            git push
+          else
+            echo "No changes to commit."
+          fi
