@@ -1,13 +1,19 @@
 """
-Daily AI-powered job alert:
-1. Fetch recent Malaysia LinkedIn jobs + full descriptions via Apify (`geoId=106808692`).
-2. Use Residential proxies so LinkedIn does not block detail pages (`desc_len > 0`).
-3. Batch-evaluate all candidates in ONE Gemini API call (stays well under 5 RPM Free Tier quota)
-   with automatic retry & fallback on 503/429 errors.
-4. Update `seen_jobs.json`, generate an interactive GitHub Pages dashboard (`docs/index.html`) with live
-   scan configuration controls, and email the new matches.
+Daily AI-powered job alert (v10):
+1. Discover direct company career portal openings in Malaysia via Google Reverse-Career Search
+   (`apify/google-search-scraper` across Workday, Greenhouse, Lever, SmartRecruiters, SuccessFactors,
+   and corporate `/careers` pages) using ITAM/SAM/HAM/CMDB/ServiceNow/Reconciliation/Audit keywords.
+2. Discover recent Malaysia LinkedIn openings (`mighty_monk/linkedin-jobs-scraper`) with agency/outsourcer
+   exclusions and full job descriptions.
+3. Batch-evaluate all candidates in ONE Gemini API call with Google Search Grounding enabled to verify:
+   - Internal Enterprise IT Only (rejecting IT vendors, software houses, system integrators, agencies).
+   - Employer Stability (checking recent news for major layoffs/retrenchments in the past 12-18 months).
+   - CV alignment and tailored resume bullet generation.
+4. Update `seen_jobs.json`, render the GitHub Pages dashboard (`docs/index.html`) with live controls
+   for LinkedIn Queries, Google Career Queries, and Employer Criteria, and send the Gmail digest.
 """
 
+import hashlib
 import json
 import os
 import re
@@ -18,14 +24,17 @@ from datetime import datetime, timezone
 from email.message import EmailMessage
 from html import escape, unescape
 from pathlib import Path
-from urllib.parse import quote_plus
+from urllib.parse import quote_plus, urlparse
+from urllib.request import Request, urlopen
 
 from apify_client import ApifyClient
 from google import genai
+from google.genai import types
 from pydantic import BaseModel, Field
 
 # ---- Settings (Overridable via Webpage UI, Workflow Inputs, or Repo Vars/Secrets) ----
-ACTOR_ID = "mighty_monk/linkedin-jobs-scraper"
+LINKEDIN_ACTOR_ID = "mighty_monk/linkedin-jobs-scraper"
+GOOGLE_SEARCH_ACTOR_ID = "apify/google-search-scraper"
 MALAYSIA_GEO_ID = "106808692"
 
 MALAYSIA_TERMS = (
@@ -60,10 +69,23 @@ MALAYSIA_TERMS = (
     "kota kinabalu",
 )
 
-DEFAULT_QUERIES = [
-    '("IT Service" OR "Service Delivery" OR "IT Operations" OR "Incident Manager" OR "Problem Manager" OR "Change Manager") AND ("Manager" OR "Lead" OR "Owner") NOT "Junior" NOT "Intern"',
-    '("CMDB" OR "ITAM" OR "Asset Management" OR "Configuration Manager" OR "BMC Discovery" OR "ServiceNow" OR "AI" OR "GenAI" OR "Digital Transformation") AND ("Manager" OR "Lead" OR "Owner" OR "Delivery") NOT "Junior"',
+DEFAULT_LINKEDIN_QUERIES = [
+    '("IT Asset Management" OR "Software Asset Management" OR "Hardware Asset Management" OR "ITAM" OR "CMDB" OR "Configuration Management") AND ("Manager" OR "Lead" OR "Owner" OR "Specialist" OR "Governance") NOT "Junior" NOT "Intern" NOT "Recruitment" NOT "Staffing" NOT "Consultancy" NOT "Outsourcing" NOT "BPO"',
+    '("ServiceNow" OR "Asset Discovery" OR "Reconciliation" OR "License Compliance" OR "Audit") AND ("Asset" OR "CMDB" OR "IT Governance" OR "Lifecycle") NOT "Junior" NOT "Intern" NOT "Recruitment" NOT "Staffing" NOT "Consultancy" NOT "Outsourcing"',
 ]
+
+DEFAULT_GOOGLE_CAREER_QUERIES = [
+    '("IT Asset Management" OR "Software Asset Management" OR "CMDB" OR "Asset Discovery") "Malaysia" (site:myworkdayjobs.com OR site:greenhouse.io OR site:lever.co OR site:smartrecruiters.com OR site:successfactors.com)',
+    '("IT Asset Management" OR "Software Asset Management" OR "CMDB Governance" OR "ServiceNow" OR "Reconciliation" OR "Audit") "Malaysia" (inurl:careers OR inurl:jobs) -site:linkedin.com -site:jobstreet.com -site:indeed.com',
+]
+
+DEFAULT_COMPANY_CRITERIA = (
+    "1. Internal Enterprise IT Only: Must be an in-house / internal IT leadership or governance role inside a non-IT core business "
+    "(e.g., banking/finance, insurance, energy/utilities, FMCG, manufacturing, healthcare, aviation, telecommunications, conglomerates, GLCs). "
+    "Strictly reject IT vendors, software houses, system integrators, IT consultancies, BPOs, and recruitment/staffing agencies (cap score <= 4).\n"
+    "2. No Recent Major Layoffs: Use Google Search to check recent news (past 12-18 months) for the employer. "
+    "If the company announced major layoffs, mass retrenchments, or severe restructuring, flag it in the AI Fit Note and cap score <= 5."
+)
 
 
 def _env(name: str, default: str) -> str:
@@ -81,7 +103,9 @@ def _env_list(name: str, default: list[str]) -> list[str]:
     return [p.strip() for p in parts if p.strip()]
 
 
-QUERIES = _env_list("SEARCH_QUERIES", DEFAULT_QUERIES)
+LINKEDIN_QUERIES = _env_list("SEARCH_QUERIES", DEFAULT_LINKEDIN_QUERIES)
+GOOGLE_CAREER_QUERIES = _env_list("GOOGLE_CAREER_QUERIES", DEFAULT_GOOGLE_CAREER_QUERIES)
+COMPANY_CRITERIA = _env("COMPANY_CRITERIA", DEFAULT_COMPANY_CRITERIA)
 LOCATION = _env("SEARCH_LOCATION", "Malaysia")
 MAX_JOBS = int(_env("MAX_JOBS", "15"))
 DEFAULT_HOURS_BACK = int(_env("HOURS_BACK", "24"))
@@ -97,9 +121,11 @@ DASHBOARD_FILE = Path("docs/index.html")
 
 class SingleJobEvaluation(BaseModel):
     job_id: str = Field(description="Exact job_id string from the input job list")
-    score: int = Field(description="Match score from 1 to 10 against candidate CV")
-    is_match: bool = Field(description="True if score >= MIN_MATCH_SCORE and seniority/domain fit")
-    reason: str = Field(description="1-2 concise sentences on why this fits or key gaps")
+    employer_type: str = Field(description="'Enterprise Internal IT' or 'IT Vendor/Consultancy/Agency'")
+    layoff_flag: bool = Field(description="True if recent major layoffs/retrenchments were found in the past 12-18 months")
+    score: int = Field(description="Match score from 1 to 10 against candidate CV AND employer criteria")
+    is_match: bool = Field(description="True ONLY if score >= MIN_MATCH_SCORE, internal enterprise IT, and no major layoff flag")
+    reason: str = Field(description="1-2 concise sentences covering CV fit, employer core business, and stability check")
     tailored_bullets: list[str] = Field(
         description="3 tailored resume bullet points aligned to this job (empty list if score < MIN_MATCH_SCORE)"
     )
@@ -130,7 +156,7 @@ def compute_hours_back() -> int:
     return DEFAULT_HOURS_BACK
 
 
-def search_url(query: str, hours_back: int) -> str:
+def linkedin_search_url(query: str, hours_back: int) -> str:
     geo_param = f"&geoId={MALAYSIA_GEO_ID}" if LOCATION.strip().lower() == "malaysia" else ""
     return (
         "https://www.linkedin.com/jobs/search/"
@@ -160,17 +186,134 @@ def _extract_description(job: dict) -> str:
     return ""
 
 
-def fetch_new_jobs(seen_ids: set[str], hours_back: int) -> list[dict]:
+def _make_career_id(url: str) -> str:
+    digest = hashlib.sha1(url.strip().lower().encode("utf-8")).hexdigest()[:12]
+    return f"gcareer_{digest}"
+
+
+def _infer_company_from_url(url: str, title: str) -> str:
+    parsed = urlparse(url)
+    host = parsed.netloc.lower()
+    parts = [p for p in parsed.path.split("/") if p]
+    if "myworkdayjobs.com" in host:
+        sub = host.split(".")[0]
+        return sub.replace("-", " ").title()
+    if any(ats in host for ats in ("greenhouse.io", "lever.co", "smartrecruiters.com")) and parts:
+        return parts[0].replace("-", " ").title()
+    # Try extracting company from title patterns like "Role at Company" or "Role - Company"
+    for sep in (" at ", " - ", " | "):
+        if sep in title:
+            tail = title.split(sep)[-1].strip()
+            if 2 <= len(tail) <= 45:
+                return tail
+    domain_parts = [d for d in host.split(".") if d not in ("www", "careers", "jobs", "career", "apply", "com", "my", "co", "org", "net")]
+    return domain_parts[0].replace("-", " ").title() if domain_parts else "Company Career Site"
+
+
+def _fetch_page_snippet(url: str) -> str:
+    try:
+        req = Request(url, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"})
+        with urlopen(req, timeout=12) as resp:
+            raw = resp.read(65536).decode("utf-8", errors="ignore")
+            clean = re.sub(r"<script[^>]*>.*?</script>", " ", raw, flags=re.S | re.I)
+            clean = re.sub(r"<style[^>]*>.*?</style>", " ", clean, flags=re.S | re.I)
+            clean = re.sub(r"<[^>]+>", " ", clean)
+            return re.sub(r"\s+", " ", unescape(clean)).strip()[:1800]
+    except Exception:
+        return ""
+
+
+def _google_tbs_param(hours_back: int) -> str:
+    if hours_back <= 24:
+        return "qdr:d"
+    if hours_back <= 168:
+        return "qdr:w"
+    return "qdr:m"
+
+
+def fetch_google_career_jobs(seen_ids: set[str], hours_back: int, max_slots: int) -> list[dict]:
+    if not GOOGLE_CAREER_QUERIES or max_slots <= 0:
+        return []
+
     client = ApifyClient(os.environ["APIFY_TOKEN"])
-    urls = [search_url(q, hours_back) for q in QUERIES]
+    tbs = _google_tbs_param(hours_back)
+    print(f"Running Google Reverse-Career Search ({len(GOOGLE_CAREER_QUERIES)} queries, window={tbs}, max_slots={max_slots})...")
+
+    run_input = {
+        "queries": "\n".join(GOOGLE_CAREER_QUERIES),
+        "maxPagesPerQuery": 1,
+        "resultsPerPage": 10,
+        "countryCode": "my" if LOCATION.strip().lower() == "malaysia" else "",
+        "languageCode": "en",
+        "customParameters": {"tbs": tbs},
+    }
+
+    candidates: list[dict] = []
+    batch_seen = set()
+    try:
+        run = client.actor(GOOGLE_SEARCH_ACTOR_ID).call(run_input=run_input)
+        dataset_id = run["defaultDatasetId"] if isinstance(run, dict) else run.default_dataset_id
+        pages = client.dataset(dataset_id).list_items().items
+
+        for page in pages:
+            for res in page.get("organicResults") or []:
+                if len(candidates) >= max_slots:
+                    break
+                url = (res.get("url") or "").strip()
+                title = (res.get("title") or "").strip()
+                snippet = (res.get("description") or "").strip()
+                if not url or not title:
+                    continue
+                # Skip generic aggregator hubs if any slipped through
+                if any(bad in url.lower() for bad in ("linkedin.com/jobs", "jobstreet.com", "indeed.com", "glassdoor.com")):
+                    continue
+
+                cid = _make_career_id(url)
+                if cid in batch_seen:
+                    continue
+                if not IGNORE_SEEN and cid in seen_ids:
+                    continue
+
+                batch_seen.add(cid)
+                page_text = _fetch_page_snippet(url)
+                full_desc = f"{snippet}\n{page_text}".strip()
+                company = _infer_company_from_url(url, title)
+
+                candidates.append({
+                    "_clean_id": cid,
+                    "_clean_url": url,
+                    "_source": "Company Career Site",
+                    "title": title,
+                    "company": company,
+                    "location": LOCATION,
+                    "description": full_desc,
+                })
+    except Exception as exc:
+        print(f"  -> Google Reverse-Career Search warning: {exc}")
+
+    print(f"Google Reverse-Career Search found {len(candidates)} candidate career-site role(s).")
+    return candidates
+
+
+def fetch_new_jobs(seen_ids: set[str], hours_back: int) -> list[dict]:
+    # Reserve up to half of MAX_JOBS for direct Google Career Site results, rest for LinkedIn
+    career_cap = max(1, MAX_JOBS // 2) if GOOGLE_CAREER_QUERIES else 0
+    career_candidates = fetch_google_career_jobs(seen_ids, hours_back, max_slots=career_cap)
+    remaining_slots = max(0, MAX_JOBS - len(career_candidates))
+
+    if remaining_slots == 0 or not LINKEDIN_QUERIES:
+        return career_candidates
+
+    client = ApifyClient(os.environ["APIFY_TOKEN"])
+    urls = [linkedin_search_url(q, hours_back) for q in LINKEDIN_QUERIES]
 
     print(
-        f"Scanning {len(urls)} search URL(s) in '{LOCATION}' for last {hours_back}h "
-        f"(ignore_seen={IGNORE_SEEN}, max_total={MAX_JOBS}, min_score={MIN_MATCH_SCORE}, proxy=RESIDENTIAL)..."
+        f"Scanning {len(urls)} LinkedIn search URL(s) in '{LOCATION}' for last {hours_back}h "
+        f"(ignore_seen={IGNORE_SEEN}, slots_left={remaining_slots}, min_score={MIN_MATCH_SCORE}, proxy=RESIDENTIAL)..."
     )
     run_input = {
         "searchUrls": urls,
-        "maxJobs": MAX_JOBS,
+        "maxJobs": remaining_slots,
         "maxConcurrency": 1,
         "requestDelayMs": 3000,
         "maxRequestsPerMinute": 15,
@@ -181,17 +324,17 @@ def fetch_new_jobs(seen_ids: set[str], hours_back: int) -> list[dict]:
             "apifyProxyGroups": ["RESIDENTIAL"],
         },
     }
-    run = client.actor(ACTOR_ID).call(run_input=run_input)
+    run = client.actor(LINKEDIN_ACTOR_ID).call(run_input=run_input)
     dataset_id = run["defaultDatasetId"] if isinstance(run, dict) else run.default_dataset_id
     items = client.dataset(dataset_id).list_items().items
 
-    new_candidates = []
-    batch_seen = set()
+    linkedin_candidates = []
+    batch_seen = {c["_clean_id"] for c in career_candidates}
     skipped_seen = 0
     skipped_location = 0
 
     for item in items:
-        if len(new_candidates) >= MAX_JOBS:
+        if len(linkedin_candidates) >= remaining_slots:
             break
 
         job_id = str(item.get("jobId") or item.get("id") or item.get("jobUrl") or "").strip()
@@ -212,13 +355,16 @@ def fetch_new_jobs(seen_ids: set[str], hours_back: int) -> list[dict]:
         batch_seen.add(job_id)
         item["_clean_id"] = job_id
         item["_clean_url"] = job_url
-        new_candidates.append(item)
+        item["_source"] = "LinkedIn"
+        linkedin_candidates.append(item)
 
+    combined = career_candidates + linkedin_candidates
     print(
-        f"Apify returned {len(items)} total -> skipped {skipped_seen} already-seen, "
-        f"{skipped_location} outside '{LOCATION}' -> evaluating {len(new_candidates)} job(s) (capped at {MAX_JOBS})."
+        f"Apify LinkedIn returned {len(items)} total -> skipped {skipped_seen} already-seen, "
+        f"{skipped_location} outside '{LOCATION}' -> evaluating {len(combined)} total job(s) "
+        f"({len(career_candidates)} Company Career Site + {len(linkedin_candidates)} LinkedIn)."
     )
-    return new_candidates
+    return combined
 
 
 def _discover_available_models(ai_client: genai.Client) -> list[str]:
@@ -236,25 +382,28 @@ def _discover_available_models(ai_client: genai.Client) -> list[str]:
     return discovered
 
 
-def _call_gemini_with_retry(ai_client: genai.Client, prompt: str) -> dict:
+def _call_gemini_with_grounding_and_retry(ai_client: genai.Client, prompt: str) -> dict:
     models_to_try = [GEMINI_MODEL] + [m for m in FALLBACK_MODELS if m != GEMINI_MODEL]
     for extra in _discover_available_models(ai_client):
         if extra not in models_to_try:
             models_to_try.append(extra)
     last_err = None
 
+    grounding_tool = types.Tool(google_search=types.GoogleSearch())
+
     for model_name in models_to_try:
         for attempt in range(1, 4):
             try:
-                print(f"Calling Gemini ({model_name}, attempt {attempt}/3)...")
+                print(f"Calling Gemini ({model_name} + Google Search Grounding, attempt {attempt}/3)...")
                 response = ai_client.models.generate_content(
                     model=model_name,
                     contents=prompt,
-                    config={
-                        "response_mime_type": "application/json",
-                        "response_schema": BatchJobEvaluation,
-                        "temperature": 0.2,
-                    },
+                    config=types.GenerateContentConfig(
+                        tools=[grounding_tool],
+                        response_mime_type="application/json",
+                        response_schema=BatchJobEvaluation,
+                        temperature=0.2,
+                    ),
                 )
                 return json.loads(response.text)
             except Exception as exc:
@@ -262,7 +411,23 @@ def _call_gemini_with_retry(ai_client: genai.Client, prompt: str) -> dict:
                 err_str = str(exc)
                 print(f"  -> {model_name} attempt {attempt} failed: {err_str[:220]}")
                 if "404" in err_str:
-                    break  # Try next model immediately
+                    break
+                # If a specific model doesn't support Search Grounding + JSON schema together, retry without grounding tool
+                if "tool" in err_str.lower() or "grounding" in err_str.lower() or "400" in err_str:
+                    try:
+                        print(f"  -> Retrying {model_name} without Search Grounding tool...")
+                        response = ai_client.models.generate_content(
+                            model=model_name,
+                            contents=prompt,
+                            config=types.GenerateContentConfig(
+                                response_mime_type="application/json",
+                                response_schema=BatchJobEvaluation,
+                                temperature=0.2,
+                            ),
+                        )
+                        return json.loads(response.text)
+                    except Exception as inner_exc:
+                        last_err = inner_exc
                 wait_sec = 12 * attempt
                 print(f"  -> Waiting {wait_sec}s before retry...")
                 time.sleep(wait_sec)
@@ -284,34 +449,49 @@ def evaluate_jobs_with_ai(jobs: list[dict], cv_text: str, seen_map: dict) -> lis
         title = job.get("title", "Unknown Role")
         company = job.get("company") or job.get("companyName") or "Unknown Company"
         loc = job.get("location") or LOCATION
+        source = job.get("_source", "LinkedIn")
         desc = _extract_description(job)
 
-        print(f"Queued [{job_id}]: {title} @ {company} ({loc}) | desc_len={len(desc)}")
+        print(f"Queued [{job_id}] ({source}): {title} @ {company} ({loc}) | desc_len={len(desc)}")
         job_map[job_id] = {
             "job": job,
             "title": title,
             "company": company,
             "loc": loc,
+            "source": source,
             "has_desc": bool(desc),
         }
-        desc_text = desc[:1500] if desc else "[Unavailable due to LinkedIn anti-bot wall — evaluate strictly from Job Title, Company, Seniority, and Location.]"
+        desc_text = (
+            desc[:1500]
+            if desc
+            else "[Unavailable — evaluate from Job Title, Company, URL, and Google Search company verification.]"
+        )
         job_blocks.append(
             f"""---
 JOB_ID: {job_id}
+SOURCE: {source}
 TITLE: {title}
 COMPANY: {company}
 LOCATION: {loc}
+URL: {job['_clean_url']}
 DESCRIPTION: {desc_text}"""
         )
 
     prompt = f"""
-Evaluate how well this candidate matches EACH of the {len(job_blocks)} job postings below.
+Evaluate how well BOTH the role AND the employer match the candidate for EACH of the {len(job_blocks)} job postings below.
 Return an evaluation entry for EVERY single JOB_ID provided.
 
-Scoring rules (be realistic and selective):
-- Score >= {MIN_MATCH_SCORE} ONLY if the candidate's seniority, leadership scope, and core technical/domain experience genuinely align (e.g., ITSM, Service Delivery, Incident/Problem/Change Management, CMDB/Asset Discovery, ServiceNow, IT Operations, AI/Automation Service Excellence).
-- Score <= 5 for junior roles, pure sales/pre-sales quotas, language-specialist roles requiring Japanese/Korean fluency not in the CV, or unrelated domains (e.g., retail banking branch/division manager).
-- Only generate 3 tailored, metric-oriented resume bullet points for jobs scoring >= {MIN_MATCH_SCORE} (use [] for lower-scoring jobs to keep output concise).
+MANDATORY EMPLOYER VETTING CRITERIA (Use Google Search to verify each company):
+{COMPANY_CRITERIA}
+
+ROLE & CV SCORING RULES:
+- Score >= {MIN_MATCH_SCORE} ONLY if:
+  (a) The employer passes BOTH Employer Vetting Criteria above (Internal Enterprise IT inside a non-IT core business, AND no recent major layoffs/retrenchments), AND
+  (b) The candidate's seniority, leadership scope, and core experience genuinely align (e.g., ITAM, SAM, HAM, CMDB Governance, Asset Discovery, ServiceNow, Licence Reconciliation, Audit Readiness, IT Service Delivery, IT Operations).
+- Set `is_match = false` and cap `score <= 4` if the employer is an IT consultancy, vendor, software house, outsourcer/BPO, or recruitment agency.
+- Set `is_match = false`, `layoff_flag = true`, and cap `score <= 5` if Google Search reveals recent major layoffs or mass retrenchments at the employer.
+- Score <= 5 for junior roles, pure sales/pre-sales quotas, or unrelated domains.
+- Only generate 3 tailored, metric-oriented resume bullet points for jobs scoring >= {MIN_MATCH_SCORE} (use [] for lower-scoring jobs).
 
 CANDIDATE CV:
 {cv_text[:7000]}
@@ -320,7 +500,7 @@ JOB LISTINGS TO EVALUATE:
 {chr(10).join(job_blocks)}
 """
 
-    batch_result = _call_gemini_with_retry(ai_client, prompt)
+    batch_result = _call_gemini_with_grounding_and_retry(ai_client, prompt)
     evaluations = batch_result.get("evaluations", [])
     matched = []
 
@@ -333,16 +513,23 @@ JOB LISTINGS TO EVALUATE:
         title = meta["title"]
         company = meta["company"]
         loc = meta["loc"]
-        fallback_note = "" if meta["has_desc"] else " (Title-based evaluation — click link to view full description on LinkedIn)"
+        source = meta["source"]
+        emp_type = ev.get("employer_type", "Enterprise Internal IT")
+        layoff_flag = bool(ev.get("layoff_flag", False))
 
         score = int(ev.get("score", 0))
-        is_match = bool(ev.get("is_match")) and score >= MIN_MATCH_SCORE
-        print(f"  [{job_id}] {title} @ {company} -> AI Score: {score}/10 | Match: {is_match}")
+        is_match = bool(ev.get("is_match")) and score >= MIN_MATCH_SCORE and not layoff_flag
+        print(
+            f"  [{job_id}] ({source}) {title} @ {company} -> Score: {score}/10 | "
+            f"Type: {emp_type} | LayoffFlag: {layoff_flag} | Match: {is_match}"
+        )
 
         if is_match:
-            seen_map[job_id] = {"status": f"matched_{score}", "date": today_str, "title": title}
+            seen_map[job_id] = {"status": f"matched_{score}", "date": today_str, "title": title, "source": source}
             matched.append({
                 "id": job_id,
+                "source": source,
+                "employer_type": emp_type,
                 "title": title,
                 "company": company,
                 "location": loc,
@@ -350,11 +537,18 @@ JOB LISTINGS TO EVALUATE:
                 "found_date": today_str,
                 "url": job["_clean_url"],
                 "score": score,
-                "reason": (ev.get("reason", "") + fallback_note).strip(),
+                "reason": ev.get("reason", "").strip(),
                 "bullets": ev.get("tailored_bullets", []),
             })
         else:
-            seen_map[job_id] = {"status": f"rejected_{score}", "date": today_str, "title": title}
+            seen_map[job_id] = {
+                "status": f"rejected_{score}",
+                "date": today_str,
+                "title": title,
+                "source": source,
+                "employer_type": emp_type,
+                "layoff_flag": layoff_flag,
+            }
 
     matched.sort(key=lambda x: x["score"], reverse=True)
     return matched
@@ -373,7 +567,7 @@ def build_email(new_matches: list[dict], hours_back: int) -> tuple[str, str]:
 
     if not new_matches:
         body = (
-            f"<p>No {escape(LOCATION)} jobs scored &ge; {MIN_MATCH_SCORE}/10 in the last {hours_back} hours.</p>"
+            f"<p>No {escape(LOCATION)} jobs passed your CV + Internal Enterprise IT + Stability filters (&ge; {MIN_MATCH_SCORE}/10) in the last {hours_back} hours.</p>"
             f"{pages_link}"
         )
         return subject, body
@@ -381,23 +575,29 @@ def build_email(new_matches: list[dict], hours_back: int) -> tuple[str, str]:
     cards = []
     for j in new_matches:
         bullets_html = "".join(f"<li>{escape(b)}</li>" for b in j.get("bullets", []))
+        src_badge = escape(j.get("source", "LinkedIn"))
+        emp_badge = escape(j.get("employer_type", "Enterprise Internal IT"))
         cards.append(
             f'<div style="border:1px solid #e2e8f0;border-radius:8px;padding:14px;margin-bottom:14px;">'
             f'<div style="font-size:16px;font-weight:bold;">'
-            f'<span style="background:#dcfce7;color:#166534;padding:2px 8px;border-radius:12px;font-size:12px;margin-right:8px;">'
+            f'<span style="background:#dcfce7;color:#166534;padding:2px 8px;border-radius:12px;font-size:12px;margin-right:6px;">'
             f'{j["score"]}/10 Match</span>'
+            f'<span style="background:#e0f2fe;color:#075985;padding:2px 8px;border-radius:12px;font-size:12px;margin-right:6px;">'
+            f'{src_badge}</span>'
+            f'<span style="background:#f3e8ff;color:#6b21a8;padding:2px 8px;border-radius:12px;font-size:12px;margin-right:8px;">'
+            f'{emp_badge}</span>'
             f'<a href="{escape(j["url"])}" style="color:#0369a1;text-decoration:none;">{escape(j["title"])}</a>'
             f'</div>'
             f'<div style="color:#475569;font-size:13px;margin:4px 0 8px;">'
             f'{escape(j["company"])} &middot; {escape(j["location"])}</div>'
-            f'<p style="margin:6px 0;font-size:14px;"><b>AI Fit Note:</b> {escape(j["reason"])}</p>'
+            f'<p style="margin:6px 0;font-size:14px;"><b>AI Fit &amp; Employer Check:</b> {escape(j["reason"])}</p>'
             f'<div style="font-size:13px;color:#334155;"><b>Suggested CV Bullets:</b>'
             f'<ul style="margin:4px 0 0 18px;">{bullets_html}</ul></div>'
             f'</div>'
         )
 
     body = (
-        f"<p>Found <b>{len(new_matches)}</b> role(s) in {escape(LOCATION)} matching your CV (&ge; {MIN_MATCH_SCORE}/10):</p>"
+        f"<p>Found <b>{len(new_matches)}</b> role(s) in {escape(LOCATION)} passing your CV + Internal Enterprise IT + No-Layoff filters (&ge; {MIN_MATCH_SCORE}/10):</p>"
         f"{pages_link}"
         f'{"".join(cards)}'
     )
@@ -425,7 +625,8 @@ def generate_dashboard(all_matches: list[dict], last_run_utc: str) -> None:
     repo = os.environ.get("GITHUB_REPOSITORY", "work-rn/job-alert")
     owner, repo_name = repo.split("/", 1) if "/" in repo else ("work-rn", "job-alert")
     jobs_json = json.dumps(all_matches, ensure_ascii=False)
-    default_queries_str = "\n".join(QUERIES)
+    default_li_str = "\n".join(LINKEDIN_QUERIES)
+    default_gc_str = "\n".join(GOOGLE_CAREER_QUERIES)
 
     html = f"""<!DOCTYPE html>
 <html lang="en">
@@ -450,14 +651,18 @@ def generate_dashboard(all_matches: list[dict], last_run_utc: str) -> None:
     #statusBanner {{ display: none; padding: 12px 14px; border-radius: 8px; background: #eff6ff; border: 1px solid #bfdbfe; color: #1e40af; font-size: 14px; margin-bottom: 16px; }}
     .settings-panel {{ display: none; background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 16px; margin-bottom: 18px; box-shadow: 0 1px 3px rgba(0,0,0,0.04); }}
     .settings-grid {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-bottom: 12px; }}
+    .field {{ margin-bottom: 10px; }}
     .field label {{ display: block; font-size: 12px; font-weight: 600; color: #334155; margin-bottom: 4px; }}
     .field input, .field select {{ width: 100%; box-sizing: border-box; }}
     .checkbox-row {{ display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; color: #334155; margin-top: 22px; }}
     .checkbox-row input {{ width: 16px; height: 16px; margin: 0; }}
     .card {{ background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 18px; margin-bottom: 14px; box-shadow: 0 1px 2px rgba(0,0,0,0.03); }}
     .card-top {{ display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }}
+    .badges {{ display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }}
     .badge {{ background: #dcfce7; color: #166534; font-weight: 700; font-size: 12px; padding: 4px 10px; border-radius: 999px; white-space: nowrap; }}
     .badge.mid {{ background: #fef9c3; color: #854d0e; }}
+    .badge.src {{ background: #e0f2fe; color: #075985; font-weight: 600; }}
+    .badge.emp {{ background: #f3e8ff; color: #6b21a8; font-weight: 600; }}
     .title {{ font-size: 18px; font-weight: 700; color: #0369a1; text-decoration: none; }}
     .meta {{ color: var(--muted); font-size: 13px; margin: 4px 0 10px; }}
     .reason {{ font-size: 14px; line-height: 1.5; margin: 0 0 10px; }}
@@ -491,7 +696,7 @@ def generate_dashboard(all_matches: list[dict], last_run_utc: str) -> None:
           </select>
         </div>
         <div class="field">
-          <label for="cfgMaxJobs">Max Jobs to Check</label>
+          <label for="cfgMaxJobs">Max Total Jobs to Check</label>
           <input type="number" id="cfgMaxJobs" min="1" max="50" value="{MAX_JOBS}" onchange="saveConfig()" />
         </div>
         <div class="field">
@@ -510,8 +715,16 @@ def generate_dashboard(all_matches: list[dict], last_run_utc: str) -> None:
         </div>
       </div>
       <div class="field">
-        <label for="cfgQueries">Search Queries (one per line)</label>
-        <textarea id="cfgQueries" rows="3" onchange="saveConfig()">{escape(default_queries_str)}</textarea>
+        <label for="cfgGoogleQueries">Google Reverse-Career Portal Queries (searches Workday, Greenhouse, Lever &amp; corporate career sites)</label>
+        <textarea id="cfgGoogleQueries" rows="3" onchange="saveConfig()">{escape(default_gc_str)}</textarea>
+      </div>
+      <div class="field">
+        <label for="cfgQueries">LinkedIn Search Queries (one per line)</label>
+        <textarea id="cfgQueries" rows="3" onchange="saveConfig()">{escape(default_li_str)}</textarea>
+      </div>
+      <div class="field">
+        <label for="cfgCompanyCriteria">Employer Vetting Criteria (enforced by Gemini + Google Search)</label>
+        <textarea id="cfgCompanyCriteria" rows="3" onchange="saveConfig()">{escape(COMPANY_CRITERIA)}</textarea>
       </div>
       <div style="display:flex; justify-content:space-between; align-items:center; margin-top:10px;">
         <span style="font-size:12px; color:#64748b;">Settings are saved in your browser and sent when you click <b>Run Scan Now</b>.</span>
@@ -522,7 +735,7 @@ def generate_dashboard(all_matches: list[dict], last_run_utc: str) -> None:
     <div id="statusBanner"></div>
 
     <div class="controls">
-      <input type="text" id="searchInput" placeholder="Filter by title, company, or keyword..." oninput="renderJobs()" />
+      <input type="text" id="searchInput" placeholder="Filter by title, company, source, or keyword..." oninput="renderJobs()" />
       <select id="scoreFilter" onchange="renderJobs()">
         <option value="0">All Saved Scores</option>
         <option value="9">9+ / 10 Only</option>
@@ -546,13 +759,15 @@ def generate_dashboard(all_matches: list[dict], last_run_utc: str) -> None:
       max_jobs: "{MAX_JOBS}",
       min_match_score: "{MIN_MATCH_SCORE}",
       search_location: {json.dumps(LOCATION)},
-      search_queries: {json.dumps(default_queries_str)}
+      google_career_queries: {json.dumps(default_gc_str)},
+      search_queries: {json.dumps(default_li_str)},
+      company_criteria: {json.dumps(COMPANY_CRITERIA)}
     }};
 
     function loadConfig() {{
       let saved = {{}};
       try {{
-        saved = JSON.parse(localStorage.getItem("gh_job_radar_cfg") || "{{}}");
+        saved = JSON.parse(localStorage.getItem("gh_job_radar_cfg_v10") || "{{}}");
       }} catch (e) {{}}
       const cfg = Object.assign({{}}, SERVER_DEFAULTS, saved);
       document.getElementById("cfgHoursBack").value = String(cfg.hours_back);
@@ -560,7 +775,9 @@ def generate_dashboard(all_matches: list[dict], last_run_utc: str) -> None:
       document.getElementById("cfgMaxJobs").value = String(cfg.max_jobs);
       document.getElementById("cfgMinScore").value = String(cfg.min_match_score);
       document.getElementById("cfgLocation").value = String(cfg.search_location);
-      document.getElementById("cfgQueries").value = String(cfg.search_queries);
+      document.getElementById("cfgGoogleQueries").value = String(cfg.google_career_queries || "");
+      document.getElementById("cfgQueries").value = String(cfg.search_queries || "");
+      document.getElementById("cfgCompanyCriteria").value = String(cfg.company_criteria || "");
       return cfg;
     }}
 
@@ -571,14 +788,16 @@ def generate_dashboard(all_matches: list[dict], last_run_utc: str) -> None:
         max_jobs: document.getElementById("cfgMaxJobs").value,
         min_match_score: document.getElementById("cfgMinScore").value,
         search_location: document.getElementById("cfgLocation").value.trim() || "Malaysia",
-        search_queries: document.getElementById("cfgQueries").value.trim()
+        google_career_queries: document.getElementById("cfgGoogleQueries").value.trim(),
+        search_queries: document.getElementById("cfgQueries").value.trim(),
+        company_criteria: document.getElementById("cfgCompanyCriteria").value.trim()
       }};
-      localStorage.setItem("gh_job_radar_cfg", JSON.stringify(cfg));
+      localStorage.setItem("gh_job_radar_cfg_v10", JSON.stringify(cfg));
       return cfg;
     }}
 
     function resetConfig() {{
-      localStorage.removeItem("gh_job_radar_cfg");
+      localStorage.removeItem("gh_job_radar_cfg_v10");
       loadConfig();
     }}
 
@@ -597,7 +816,7 @@ def generate_dashboard(all_matches: list[dict], last_run_utc: str) -> None:
       const q = document.getElementById("searchInput").value.toLowerCase();
       const minScore = parseInt(document.getElementById("scoreFilter").value, 10);
       const filtered = JOBS.filter(j => {{
-        const hay = `${{j.title}} ${{j.company}} ${{j.location}} ${{j.reason}}`.toLowerCase();
+        const hay = `${{j.title}} ${{j.company}} ${{j.location}} ${{j.source || ''}} ${{j.employer_type || ''}} ${{j.reason}}`.toLowerCase();
         return j.score >= minScore && hay.includes(q);
       }});
 
@@ -615,14 +834,18 @@ def generate_dashboard(all_matches: list[dict], last_run_utc: str) -> None:
               <a class="title" href="${{escapeHtml(j.url)}}" target="_blank" rel="noopener">${{escapeHtml(j.title)}}</a>
               <div class="meta">${{escapeHtml(j.company)}} &middot; ${{escapeHtml(j.location)}} &middot; Found ${{escapeHtml(j.found_date)}}</div>
             </div>
-            <span class="badge ${{j.score < 8 ? 'mid' : ''}}">${{j.score}}/10 Match</span>
+            <div class="badges">
+              <span class="badge src">${{escapeHtml(j.source || 'LinkedIn')}}</span>
+              <span class="badge emp">${{escapeHtml(j.employer_type || 'Enterprise Internal IT')}}</span>
+              <span class="badge ${{j.score < 8 ? 'mid' : ''}}">${{j.score}}/10 Match</span>
+            </div>
           </div>
-          <p class="reason"><strong>AI Fit Note:</strong> ${{escapeHtml(j.reason)}}</p>
+          <p class="reason"><strong>AI Fit &amp; Employer Check:</strong> ${{escapeHtml(j.reason)}}</p>
           <details>
             <summary>View 3 Tailored CV Bullet Points</summary>
             <ul>${{(j.bullets || []).map(b => `<li>${{escapeHtml(b)}}</li>`).join("")}}</ul>
           </details>
-          <a class="apply-btn" href="${{escapeHtml(j.url)}}" target="_blank" rel="noopener">View &amp; Apply on LinkedIn &rarr;</a>
+          <a class="apply-btn" href="${{escapeHtml(j.url)}}" target="_blank" rel="noopener">View &amp; Apply &rarr;</a>
         </div>
       `).join("");
     }}
@@ -656,7 +879,7 @@ def generate_dashboard(all_matches: list[dict], last_run_utc: str) -> None:
 
       const btn = document.getElementById("runBtn");
       btn.disabled = true;
-      setBanner(`Triggering scan (${{cfg.hours_back}}h window, max ${{cfg.max_jobs}} jobs, ignore_seen=${{cfg.ignore_seen}})...`);
+      setBanner(`Triggering scan (${{cfg.hours_back}}h window, max ${{cfg.max_jobs}} jobs, Google Career Search + LinkedIn)...`);
 
       try {{
         const dispatchRes = await fetch(
@@ -676,14 +899,16 @@ def generate_dashboard(all_matches: list[dict], last_run_utc: str) -> None:
                 max_jobs: String(cfg.max_jobs),
                 min_match_score: String(cfg.min_match_score),
                 search_location: String(cfg.search_location),
-                search_queries: String(cfg.search_queries)
+                google_career_queries: String(cfg.google_career_queries),
+                search_queries: String(cfg.search_queries),
+                company_criteria: String(cfg.company_criteria)
               }}
             }})
           }}
         );
 
         if (!dispatchRes.ok) {{
-          throw new Error(`GitHub API error (${{dispatchRes.status}}). Check repo name, PAT permissions, and workflow inputs.`);
+          throw new Error(`GitHub API error (${{dispatchRes.status}}). Ensure job_alert.yml has the v10 inputs.`);
         }}
 
         setBanner("Workflow queued! Polling status every 10s (usually takes 60-90s)...");
