@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-11-28T15:05:38.071124+00:00",
+  "last_run_utc": "2026-11-28T15:15:05.529711+00:00",
   "seen": {
     "4495000653": {
       "status": "no_description",
@@ -27,9 +27,10 @@
       "title": "IT Infrastructure Manager"
     },
     "4495014700": {
-      "status": "no_description",
-      "date": "2026-11-26",
-      "title": "Country Infrastructure Regional Lead (Indonesia/Malaysia)"
+      "status": "matched_8",
+      "date": "2026-11-28",
+      "title": "Country Infrastructure Regional Lead (Indonesia/Malaysia)",
+      "source": "LinkedIn"
     },
     "4495285448": {
       "status": "no_description",
@@ -107,9 +108,10 @@
       "title": "Senior Manager, Settlements"
     },
     "4486590033": {
-      "status": "no_description",
-      "date": "2026-11-26",
-      "title": "Senior Specialist iSeries & System Infrastructure"
+      "status": "matched_8",
+      "date": "2026-11-28",
+      "title": "Senior Specialist iSeries & System Infrastructure",
+      "source": "LinkedIn"
     },
     "4334102808": {
       "status": "no_description",
@@ -142,9 +144,12 @@
       "title": "Third Party Cyber Risk & Portfolio Manager"
     },
     "4494990102": {
-      "status": "no_description",
-      "date": "2026-11-26",
-      "title": "EUC Device Services Specialist"
+      "status": "rejected_4",
+      "date": "2026-11-28",
+      "title": "EUC Device Services Specialist",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
     },
     "4494988833": {
       "status": "no_description",
@@ -357,9 +362,10 @@
       "title": "Lead, Platform Engineering & IT Operations"
     },
     "4493854583": {
-      "status": "matched_7",
+      "status": "matched_8",
       "date": "2026-11-28",
-      "title": "Manager, Information Technology"
+      "title": "Manager, Information Technology",
+      "source": "LinkedIn"
     },
     "4495068275": {
       "status": "rejected_3",
@@ -385,15 +391,13 @@
       "layoff_flag": false
     },
     "4493879848": {
-      "status": "rejected_5",
+      "status": "matched_7",
       "date": "2026-11-28",
       "title": "Asset & Maintenance Systems Engineer",
-      "source": "LinkedIn",
-      "employer_type": "Enterprise Internal IT",
-      "layoff_flag": false
+      "source": "LinkedIn"
     },
     "4488093765": {
-      "status": "rejected_5",
+      "status": "rejected_6",
       "date": "2026-11-28",
       "title": "Business Operations Manager, Data Centre Group Asia Pacific",
       "source": "LinkedIn",
@@ -401,7 +405,7 @@
       "layoff_flag": false
     },
     "4453055637": {
-      "status": "rejected_5",
+      "status": "rejected_6",
       "date": "2026-11-28",
       "title": "Master Data Specialist",
       "source": "LinkedIn",
@@ -423,9 +427,433 @@
       "source": "LinkedIn",
       "employer_type": "IT Vendor/Consultancy/Agency",
       "layoff_flag": false
+    },
+    "gcareer_807c9197ec41": {
+      "status": "matched_9",
+      "date": "2026-11-28",
+      "title": "Senior Analyst, IT Asset & Licence Management-1",
+      "source": "Company Career Site"
+    },
+    "gcareer_f06c127eaacb": {
+      "status": "matched_9",
+      "date": "2026-11-28",
+      "title": "Senior Analyst, IT Asset & Licence Management-2",
+      "source": "Company Career Site"
+    },
+    "gcareer_305bb53e2825": {
+      "status": "matched_9",
+      "date": "2026-11-28",
+      "title": "Senior Analyst, IT Asset & Licence Management-2",
+      "source": "Company Career Site"
+    },
+    "gcareer_375f0717b79e": {
+      "status": "matched_8",
+      "date": "2026-11-28",
+      "title": "Assistant Manager, Information Technology Management",
+      "source": "Company Career Site"
+    },
+    "gcareer_d4e990a32885": {
+      "status": "matched_8",
+      "date": "2026-11-28",
+      "title": "Assistant Manager, Information Technology Management",
+      "source": "Company Career Site"
+    },
+    "gcareer_bdda3647e61e": {
+      "status": "rejected_4",
+      "date": "2026-11-28",
+      "title": "IT Configuration Manager - Myworkdayjobs.com",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "gcareer_dd3c03854759": {
+      "status": "matched_9",
+      "date": "2026-11-28",
+      "title": "Manager, ServiceNow ITOM Platform Delivery and Support",
+      "source": "Company Career Site"
+    },
+    "gcareer_95007896095b": {
+      "status": "matched_8",
+      "date": "2026-11-28",
+      "title": "Director- CMDB & Configuration Management",
+      "source": "Company Career Site"
+    },
+    "gcareer_17a9c6896fcf": {
+      "status": "matched_8",
+      "date": "2026-11-28",
+      "title": "Manager, ServiceNow Consultant - Myworkdayjobs.com",
+      "source": "Company Career Site"
+    },
+    "gcareer_8d16b4842517": {
+      "status": "matched_8",
+      "date": "2026-11-28",
+      "title": "Senior Executive, Enterprise Application Platforms & Automation ...",
+      "source": "Company Career Site"
+    },
+    "gcareer_6186417b814c": {
+      "status": "rejected_3",
+      "date": "2026-11-28",
+      "title": "696 Servicenow Jobs in Malaysia",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "gcareer_76d482164250": {
+      "status": "matched_8",
+      "date": "2026-11-28",
+      "title": "Global IT Configuration Manager - ServiceNow CMDB",
+      "source": "Company Career Site"
+    },
+    "gcareer_2acb9a8c440e": {
+      "status": "rejected_3",
+      "date": "2026-11-28",
+      "title": "ServiceNow and Software Asset Management",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "gcareer_f84537a44ef6": {
+      "status": "rejected_4",
+      "date": "2026-11-28",
+      "title": "IT Configuration Manager – AVEVA – Pekerjaan Kuala ...",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "gcareer_3e83ed53c43f": {
+      "status": "rejected_3",
+      "date": "2026-11-28",
+      "title": "Cmdb Jobs In Malaysia",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4495095000": {
+      "status": "matched_9",
+      "date": "2026-11-28",
+      "title": "IT Service Governance & Operational Excellence Manager",
+      "source": "LinkedIn"
+    },
+    "4494932876": {
+      "status": "rejected_4",
+      "date": "2026-11-28",
+      "title": "Supply Chain & Engineering - Manufacturing & Ops",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4494986832": {
+      "status": "rejected_4",
+      "date": "2026-11-28",
+      "title": "ServiceNow Platform Administrator - ITSM",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4414950695": {
+      "status": "rejected_5",
+      "date": "2026-11-28",
+      "title": "Senior Associate, Internal Control",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4455264698": {
+      "status": "rejected_5",
+      "date": "2026-11-28",
+      "title": "Facilities Contract & Vendor Services",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4487709795": {
+      "status": "rejected_6",
+      "date": "2026-11-28",
+      "title": "Master Data Analyst",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4487594700": {
+      "status": "rejected_4",
+      "date": "2026-11-28",
+      "title": "Senior Analyst, Procurement Technology & Data",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
     }
   },
   "matched_jobs": [
+    {
+      "id": "gcareer_807c9197ec41",
+      "source": "Company Career Site",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Senior Analyst, IT Asset & Licence Management-1",
+      "company": "Aia",
+      "location": "Malaysia",
+      "posted_at": "2026-11-28",
+      "found_date": "2026-11-28",
+      "url": "https://aia.wd3.myworkdayjobs.com/External/job/Kuala-Lumpur-AIA-Digital-Malaysia/Senior-Analyst--IT-Asset---Licence-Management-1_JR-72186-1",
+      "score": 9,
+      "reason": "AIA is an enterprise internal insurance business with stable operations. The role closely aligns with candidate experience in asset discovery, SAM, HAM, and CMDB governance.",
+      "bullets": [
+        "Led global IT asset discovery using BMC Discovery across 700,000 assets and 8 business units, ensuring precise software and hardware license reconciliation.",
+        "Collaborated with ServiceNow to integrate asset discovery data directly into the CMDB, improving configuration data accuracy and compliance.",
+        "Implemented automated data quality monitoring with predefined thresholds to identify abnormal data volumes and integrity risks."
+      ]
+    },
+    {
+      "id": "gcareer_f06c127eaacb",
+      "source": "Company Career Site",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Senior Analyst, IT Asset & Licence Management-2",
+      "company": "Aia",
+      "location": "Malaysia",
+      "posted_at": "2026-11-28",
+      "found_date": "2026-11-28",
+      "url": "https://aia.wd3.myworkdayjobs.com/vi-VN/External/job/Kuala-Lumpur-AIA-Digital-Malaysia/Senior-Analyst--IT-Asset---Licence-Management-2_JR-72185-1",
+      "score": 9,
+      "reason": "AIA provides stable internal IT functions within the insurance sector. Candidate brings strong matching experience in asset discovery, CMDB, and compliance reporting.",
+      "bullets": [
+        "Managed schedule data reload workflows and acted as primary contact for asset discovery issues and escalations.",
+        "Maintained audit-ready provisioning and configuration baselines by reconciling user accounts and mapping asset relationships.",
+        "Established real-time ticket monitoring against SLA targets, cutting SLA breaches by 93% year-over-year."
+      ]
+    },
+    {
+      "id": "gcareer_305bb53e2825",
+      "source": "Company Career Site",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Senior Analyst, IT Asset & Licence Management-2",
+      "company": "Aia",
+      "location": "Malaysia",
+      "posted_at": "2026-11-28",
+      "found_date": "2026-11-28",
+      "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Senior-Analyst--IT-Asset---Licence-Management-2_JR-72185-1",
+      "score": 9,
+      "reason": "Internal enterprise IT role at AIA matching the candidate's exact background in SAM, HAM, asset discovery, and CMDB reconciliation.",
+      "bullets": [
+        "Served as Subject Matter Expert to business users regarding asset lifecycle, data baselines, and relation between Asset Discovery and CMDB.",
+        "Automated data quality monitoring to flag inconsistencies and data integrity issues proactively.",
+        "Reduced L3 support dependency by building comprehensive SOPs, knowledge bases, and cross-training L2 engineers."
+      ]
+    },
+    {
+      "id": "gcareer_dd3c03854759",
+      "source": "Company Career Site",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Manager, ServiceNow ITOM Platform Delivery and Support",
+      "company": "Aia",
+      "location": "Malaysia",
+      "posted_at": "2026-11-28",
+      "found_date": "2026-11-28",
+      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Manager--Platform-Delivery-and-Support_JR-68033-1",
+      "score": 9,
+      "reason": "AIA internal IT platform delivery and support role. Perfect fit for candidate's ServiceNow ITOM, CMDB, CSDM, and infrastructure integration skills.",
+      "bullets": [
+        "Integrated asset discovery data into ServiceNow CMDB, driving structural improvements in CSDM and infrastructure configuration accuracy.",
+        "Automated data quality monitoring and established real-time ticket tracking, reducing SLA breaches by 93%.",
+        "Acted as SME for asset discovery and CMDB relationship mapping across multiple global business units."
+      ]
+    },
+    {
+      "id": "4495095000",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "IT Service Governance & Operational Excellence Manager",
+      "company": "Mettler-Toledo International, Inc",
+      "location": "Petaling Jaya, Selangor, Malaysia",
+      "posted_at": "2026-11-28",
+      "found_date": "2026-11-28",
+      "url": "https://my.linkedin.com/jobs/view/it-service-governance-operational-excellence-manager-at-mettler-toledo-international-inc-4495095000?position=2&pageNum=0",
+      "score": 9,
+      "reason": "Mettler-Toledo is a global precision instrument manufacturer with a stable internal IT governance structure. Fits candidate's operational excellence and IT service management experience.",
+      "bullets": [
+        "Maintained 98%+ SLA compliance on incident management and led cross-functional operational improvements.",
+        "Implemented automated quality controls and real-time dashboards to slash SLA breaches by 93%.",
+        "Developed comprehensive SOPs and knowledge bases to minimize L3 dependencies and ensure operational resilience."
+      ]
+    },
+    {
+      "id": "gcareer_375f0717b79e",
+      "source": "Company Career Site",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Assistant Manager, Information Technology Management",
+      "company": "Aia",
+      "location": "Malaysia",
+      "posted_at": "2026-11-28",
+      "found_date": "2026-11-28",
+      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Assistant-Manager--Information-Technology-Management_JR-60961-1",
+      "score": 8,
+      "reason": "AIA is an enterprise internal IT environment. The assistant manager role fits the candidate's operational leadership and IT asset management background.",
+      "bullets": [
+        "Sustained 98%+ SLA compliance on Incident Management over a full year while leading operational L2 engineering efforts.",
+        "Replaced manual source checks with Zabbix and Grafana alerting, saving 10 hours monthly and catching failures early.",
+        "Reviewed and approved monthly security patching plans to ensure minimal business disruption and full internal process compliance."
+      ]
+    },
+    {
+      "id": "gcareer_d4e990a32885",
+      "source": "Company Career Site",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Assistant Manager, Information Technology Management",
+      "company": "Aia",
+      "location": "Malaysia",
+      "posted_at": "2026-11-28",
+      "found_date": "2026-11-28",
+      "url": "https://aia.wd3.myworkdayjobs.com/en-US/AIA-Digital/job/Assistant-Manager--Information-Technology-Management_JR-60961",
+      "score": 8,
+      "reason": "Internal IT operations and asset management role at AIA. Matches candidate's experience in service desk support, ITAM, and operational excellence.",
+      "bullets": [
+        "Managed L2 team execution, maintaining high SLA compliance and driving proactive issue resolution processes.",
+        "Initiated daily morning service checks across critical jobs and interfaces to detect and resolve issues before business impact.",
+        "Engineered automated monitoring tools using Python/Bash and Zabbix/Grafana to secure high systems availability."
+      ]
+    },
+    {
+      "id": "gcareer_95007896095b",
+      "source": "Company Career Site",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Director- CMDB & Configuration Management",
+      "company": "Astrazeneca",
+      "location": "Malaysia",
+      "posted_at": "2026-11-28",
+      "found_date": "2026-11-28",
+      "url": "https://astrazeneca.wd3.myworkdayjobs.com/ms-MY/Careers/job/Director--CMDB---Configuration-Management_R-263689/apply/useMyLastApplication",
+      "score": 8,
+      "reason": "AstraZeneca is a major pharmaceutical enterprise. The Director CMDB role aligns with candidate's extensive configuration management and asset discovery expertise.",
+      "bullets": [
+        "Directed large-scale enterprise asset discovery initiatives covering 700,000+ assets across multiple regions.",
+        "Established robust data quality monitoring, automated consistency checks, and comprehensive SOPs to ensure audit readiness.",
+        "Collaborated closely with platform teams to integrate discovery tools into ServiceNow CMDB for enhanced visibility."
+      ]
+    },
+    {
+      "id": "gcareer_17a9c6896fcf",
+      "source": "Company Career Site",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Manager, ServiceNow Consultant - Myworkdayjobs.com",
+      "company": "Aia",
+      "location": "Malaysia",
+      "posted_at": "2026-11-28",
+      "found_date": "2026-11-28",
+      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Manager--ServiceNow-Consultant_JR-59193-1",
+      "score": 8,
+      "reason": "AIA internal IT ServiceNow role. Matches candidate's expertise with CMDB classes, discovery patterns, and foundational data administration.",
+      "bullets": [
+        "Configured business rules, discovery patterns, and foundation data requirements within ServiceNow platforms.",
+        "Integrated large-scale discovery feeds into ServiceNow CMDB to enhance configuration item visibility.",
+        "Maintained rigorous process compliance and documentation standards aligned with IT service management best practices."
+      ]
+    },
+    {
+      "id": "gcareer_8d16b4842517",
+      "source": "Company Career Site",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Senior Executive, Enterprise Application Platforms & Automation ...",
+      "company": "Airasia",
+      "location": "Malaysia",
+      "posted_at": "2026-11-28",
+      "found_date": "2026-11-28",
+      "url": "https://airasia.wd3.myworkdayjobs.com/ms-MY/Careers/job/Enterprise-Application-Platforms---Automation-Lead_JR0035375",
+      "score": 8,
+      "reason": "AirAsia is an enterprise aviation/travel firm managing internal platforms. Role matches candidate's CMDB, asset management, and monitoring background.",
+      "bullets": [
+        "Designed and implemented monitoring, observability, and CMDB configuration tracking solutions across enterprise infrastructure.",
+        "Automated log and metric monitoring using Zabbix/Grafana to drastically cut down manual checking overhead.",
+        "Sustained 98%+ SLA compliance on incident remediation and managed automated alerting mechanisms."
+      ]
+    },
+    {
+      "id": "gcareer_76d482164250",
+      "source": "Company Career Site",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Global IT Configuration Manager - ServiceNow CMDB",
+      "company": "ServiceNow CMDB",
+      "location": "Malaysia",
+      "posted_at": "2026-11-28",
+      "found_date": "2026-11-28",
+      "url": "https://www.jobleads.com/my/job/global-it-configuration-manager-servicenow-cmdb--kuala-lumpur--e2d98dc05e198ae882b7e0131d40cba50",
+      "score": 8,
+      "reason": "Role hosted within AIA Digital+ (internal enterprise IT for AIA), fitting candidate's ServiceNow CMDB and integration skills.",
+      "bullets": [
+        "Led global IT asset discovery and ServiceNow CMDB integration across complex multi-unit environments.",
+        "Built automated alerting and quality control workflows to ensure high data accuracy and rapid incident response.",
+        "Authored SOPs and cross-trained L2 engineering teams to streamline service delivery and problem management."
+      ]
+    },
+    {
+      "id": "4486590033",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Senior Specialist iSeries & System Infrastructure",
+      "company": "UOB",
+      "location": "Greater Kuala Lumpur",
+      "posted_at": "2026-11-28",
+      "found_date": "2026-11-28",
+      "url": "https://my.linkedin.com/jobs/view/senior-specialist-iseries-system-infrastructure-at-uob-4486590033?position=9&pageNum=0",
+      "score": 8,
+      "reason": "UOB is a major regional bank with stable internal IT infrastructure operations. Matches candidate's enterprise Linux, infrastructure support, and automation skills.",
+      "bullets": [
+        "Managed L2 enterprise infrastructure operations, sustaining 98%+ SLA compliance on incident resolutions.",
+        "Automated routine monitoring and system checks using PowerShell, Python, and Bash, saving hours of manual work.",
+        "Reviewed and coordinated monthly security patching plans to guarantee zero unmanaged risk to core banking environments."
+      ]
+    },
+    {
+      "id": "4493854583",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Manager, Information Technology",
+      "company": "WD",
+      "location": "Kuching, Sarawak, Malaysia",
+      "posted_at": "2026-11-28",
+      "found_date": "2026-11-28",
+      "url": "https://my.linkedin.com/jobs/view/manager-information-technology-at-wd-4493854583?position=4&pageNum=1",
+      "score": 8,
+      "reason": "Western Digital (WD) is a major manufacturing enterprise with an internal IT department. Role aligns with candidate's IT operations, infrastructure, and team leadership experience.",
+      "bullets": [
+        "Led L2 IT operations teams to sustain high availability and 98%+ SLA compliance across global systems.",
+        "Implemented automated alert monitoring with Zabbix/Grafana, eliminating manual checks and preventing escalations.",
+        "Created standardized operating procedures and knowledge bases to streamline incident and problem management."
+      ]
+    },
+    {
+      "id": "4495014700",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Country Infrastructure Regional Lead (Indonesia/Malaysia)",
+      "company": "Standard Chartered",
+      "location": "Greater Kuala Lumpur",
+      "posted_at": "2026-11-28",
+      "found_date": "2026-11-28",
+      "url": "https://my.linkedin.com/jobs/view/country-infrastructure-regional-lead-indonesia-malaysia-at-standard-chartered-4495014700?position=3&pageNum=1",
+      "score": 8,
+      "reason": "Standard Chartered is an international banking enterprise with internal IT regional leadership. Matches candidate's infrastructure and operations management expertise.",
+      "bullets": [
+        "Managed regional infrastructure operations and asset workflows supporting high-availability enterprise environments.",
+        "Enforced rigorous compliance, audit readiness, and security patch management governance across infrastructure nodes.",
+        "Built automated monitoring scripts and data quality checks to ensure operational resilience and early risk detection."
+      ]
+    },
+    {
+      "id": "4493879848",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Asset & Maintenance Systems Engineer",
+      "company": "NOV",
+      "location": "Senai, Johore, Malaysia",
+      "posted_at": "2026-11-28",
+      "found_date": "2026-11-28",
+      "url": "https://my.linkedin.com/jobs/view/asset-maintenance-systems-engineer-at-nov-4493879848?position=8&pageNum=0",
+      "score": 7,
+      "reason": "National Oilwell Varco (NOV) is an industrial manufacturing enterprise. The asset management and systems engineering focus aligns well with candidate's infrastructure and discovery experience.",
+      "bullets": [
+        "Managed asset discovery and data lifecycle workflows across complex enterprise environments.",
+        "Replaced manual source checks with robust Zabbix and Grafana alerts, improving system reliability.",
+        "Engineered automated data quality monitoring and reconciliation scripts using Python and SQL."
+      ]
+    },
     {
       "id": "4462161459",
       "title": "GLOBAL SERVICE DESK MANAGER",
@@ -472,22 +900,6 @@
         "Steered enterprise IT operations and automated monitoring implementations, cutting critical incident SLA breaches by 93% year-over-year.",
         "Leveraged Docker, Kubernetes, Linux, and cloud architectures to manage platform stability and support discovery of 700,000+ enterprise assets.",
         "Engineered automation workflows via PowerShell, Python, and Grafana/Zabbix to replace manual checks and ensure robust platform resilience."
-      ]
-    },
-    {
-      "id": "4493854583",
-      "title": "Manager, Information Technology",
-      "company": "WD",
-      "location": "Kuching, Sarawak, Malaysia",
-      "posted_at": "2026-11-28",
-      "found_date": "2026-11-28",
-      "url": "https://my.linkedin.com/jobs/view/manager-information-technology-at-wd-4493854583?position=1&pageNum=1",
-      "score": 7,
-      "reason": "Good match for IT management overseeing infrastructure, service operations, compliance, patching, and support governance. (Title-based evaluation — click link to view full description on LinkedIn)",
-      "bullets": [
-        "Managed enterprise IT operations and L2 support teams, sustaining over 98% SLA compliance for global operational units.",
-        "Governed monthly patching approvals, security risk mitigations, and user provisioning audits across a 1,400-user enterprise ecosystem.",
-        "Supervised global IT asset lifecycle and CMDB configuration tracking for 700,000+ assets, standardizing SOPs and operational hygiene."
       ]
     },
     {
