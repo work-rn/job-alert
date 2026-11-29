@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-11-28T15:15:05.529711+00:00",
+  "last_run_utc": "2026-11-29T02:11:20.124267+00:00",
   "seen": {
     "4495000653": {
       "status": "no_description",
@@ -581,6 +581,126 @@
       "source": "LinkedIn",
       "employer_type": "IT Vendor/Consultancy/Agency",
       "layoff_flag": false
+    },
+    "gcareer_e74f34ef9f66": {
+      "status": "rejected_4",
+      "date": "2026-11-29",
+      "title": "IT Configuration Manager - Myworkdayjobs.com",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "gcareer_c45550cb6e8d": {
+      "status": "rejected_3",
+      "date": "2026-11-29",
+      "title": "Recruitment: Home",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "gcareer_8d9bb47f5e33": {
+      "status": "rejected_3",
+      "date": "2026-11-29",
+      "title": "Cayman Islands: Careers",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "gcareer_349a1652efb9": {
+      "status": "rejected_2",
+      "date": "2026-11-29",
+      "title": "CFI Careers | Join Our Team",
+      "source": "Company Career Site",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "gcareer_9df777d088f5": {
+      "status": "rejected_1",
+      "date": "2026-11-29",
+      "title": "That one dramebaaz employee 😤🫠 #fyp # ...",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": true
+    },
+    "gcareer_1610552bb496": {
+      "status": "rejected_1",
+      "date": "2026-11-29",
+      "title": "exploring industrial demand trend's in pakistan software ...",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "gcareer_164aa8afba8b": {
+      "status": "rejected_1",
+      "date": "2026-11-29",
+      "title": "UI/UX Jobs Board",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4471895707": {
+      "status": "rejected_5",
+      "date": "2026-11-29",
+      "title": "Technical Data Protection Specialist",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4477345854": {
+      "status": "rejected_3",
+      "date": "2026-11-29",
+      "title": "Associate, Service Delivery Support Engineer",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": true
+    },
+    "4479382876": {
+      "status": "rejected_2",
+      "date": "2026-11-29",
+      "title": "Renewal Account Manager",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4462758913": {
+      "status": "rejected_5",
+      "date": "2026-11-29",
+      "title": "OPERATIONS EXCELLENCE SPECIALIST",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": true
+    },
+    "4426049219": {
+      "status": "rejected_3",
+      "date": "2026-11-29",
+      "title": "Specialist Contact Management",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4424491850": {
+      "status": "rejected_4",
+      "date": "2026-11-29",
+      "title": "DRSC Assurance - IT Audit - Senior Consultant / Manager",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4436198400": {
+      "status": "rejected_3",
+      "date": "2026-11-29",
+      "title": "Security Product Services Engineer",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4462020076": {
+      "status": "rejected_3",
+      "date": "2026-11-29",
+      "title": "Data Center Engineering Operations FTC, AWS Infrastructure Operations",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": true
     }
   },
   "matched_jobs": [
