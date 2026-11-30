@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-11-29T02:11:20.124267+00:00",
+  "last_run_utc": "2026-11-30T02:23:21.790150+00:00",
   "seen": {
     "4495000653": {
       "status": "no_description",
@@ -701,9 +701,137 @@
       "source": "LinkedIn",
       "employer_type": "IT Vendor/Consultancy/Agency",
       "layoff_flag": true
+    },
+    "gcareer_4a8ea9f38b4f": {
+      "status": "rejected_4",
+      "date": "2026-11-30",
+      "title": "IT Configuration Manager – AVEVA – Job Kuala Lumpur ...",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "gcareer_6e34eadc6743": {
+      "status": "rejected_1",
+      "date": "2026-11-30",
+      "title": "Software asset management jobs in Malaysia",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "gcareer_74795f621201": {
+      "status": "rejected_1",
+      "date": "2026-11-30",
+      "title": "32 Servicenow It Asset Management Jobs in India",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "gcareer_a47219070191": {
+      "status": "rejected_1",
+      "date": "2026-11-30",
+      "title": "4 Cmdb And Asset Management Jobs in Mumbai",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "gcareer_c387d5ef0efb": {
+      "status": "rejected_2",
+      "date": "2026-11-30",
+      "title": "36108+ Servicenow Developer To Enhance Enterprise Asset ...",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "gcareer_06a3ba401c26": {
+      "status": "rejected_3",
+      "date": "2026-11-30",
+      "title": "ServiceNow Administrator (CMDB) — Malaysia · 11k | theHRkey",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "gcareer_eca210067518": {
+      "status": "matched_9",
+      "date": "2026-11-30",
+      "title": "Senior Analyst, IT Asset & Licence Management-2",
+      "source": "Company Career Site"
+    },
+    "4435543595": {
+      "status": "rejected_5",
+      "date": "2026-11-30",
+      "title": "Lead Data Quality Steward",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4495664686": {
+      "status": "rejected_3",
+      "date": "2026-11-30",
+      "title": "Lead Consultant - Oracle Risk Management",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4495661762": {
+      "status": "rejected_5",
+      "date": "2026-11-30",
+      "title": "Manager - IT Security",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4495637666": {
+      "status": "rejected_3",
+      "date": "2026-11-30",
+      "title": "Information Technology Application Manager",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4454054301": {
+      "status": "rejected_4",
+      "date": "2026-11-30",
+      "title": "Telecom Expense Lead Specialist",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": true
+    },
+    "4471859185": {
+      "status": "rejected_3",
+      "date": "2026-11-30",
+      "title": "Finance Governance Specialist",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4461955344": {
+      "status": "rejected_2",
+      "date": "2026-11-30",
+      "title": "IT Engineer (Japanese Speaker) - Entry level",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": true
     }
   },
   "matched_jobs": [
+    {
+      "id": "gcareer_eca210067518",
+      "source": "Company Career Site",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Senior Analyst, IT Asset & Licence Management-2",
+      "company": "Aia",
+      "location": "Malaysia",
+      "posted_at": "2026-11-30",
+      "found_date": "2026-11-30",
+      "url": "https://aia.wd3.myworkdayjobs.com/en-US/aia-digital/job/Kuala-Lumpur-AIA-Digital-Malaysia/Senior-Analyst--IT-Asset---Licence-Management-2_JR-72185",
+      "score": 9,
+      "reason": "AIA is a premier pan-Asian insurance group with stable internal IT operations and no major layoffs. The candidate's extensive background in asset discovery, CMDB integration, and SAM/HAM audit readiness matches the role requirements perfectly.",
+      "bullets": [
+        "Owned global IT asset discovery across 700,000+ assets and integrated datasets into ServiceNow CMDB to drive high configuration data accuracy for SAM and HAM.",
+        "Implemented automated data quality monitoring with predefined anomaly thresholds, streamlining license reconciliation and ensuring continuous external audit readiness.",
+        "Spearheaded IT asset baseline governance and user provisioning reviews, reducing incident SLA breaches by 93% and eliminating compliance risks."
+      ]
+    },
     {
       "id": "gcareer_807c9197ec41",
       "source": "Company Career Site",
