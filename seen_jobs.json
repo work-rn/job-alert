@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-01T03:13:22.357876+00:00",
+  "last_run_utc": "2026-12-02T03:21:35.902960+00:00",
   "seen": {
     "4495000653": {
       "status": "no_description",
@@ -875,9 +875,105 @@
       "source": "LinkedIn",
       "employer_type": "Enterprise Internal IT",
       "layoff_flag": false
+    },
+    "4496261163": {
+      "status": "rejected_3",
+      "date": "2026-12-02",
+      "title": "Enterprise Asset Management (EAM) Consultant",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4496587860": {
+      "status": "rejected_3",
+      "date": "2026-12-02",
+      "title": "Crisit Manager (Japanese)",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4496717454": {
+      "status": "rejected_3",
+      "date": "2026-12-02",
+      "title": "Head of Master Data Management",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4494806852": {
+      "status": "matched_7",
+      "date": "2026-12-02",
+      "title": "Senior Specialist, Digital Workplace",
+      "source": "LinkedIn"
+    },
+    "4444947553": {
+      "status": "rejected_4",
+      "date": "2026-12-02",
+      "title": "Sr. Manager, IT Engineering",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4496263197": {
+      "status": "rejected_4",
+      "date": "2026-12-02",
+      "title": "Treasury Specialist",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4496595591": {
+      "status": "matched_8",
+      "date": "2026-12-02",
+      "title": "MONITORING SPECIALIST - IT APPLICATION AND INFRASTRUCTURE",
+      "source": "LinkedIn"
+    },
+    "4496584194": {
+      "status": "rejected_4",
+      "date": "2026-12-02",
+      "title": "Category Manager - IT Procurement",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
     }
   },
   "matched_jobs": [
+    {
+      "id": "4496595591",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "MONITORING SPECIALIST - IT APPLICATION AND INFRASTRUCTURE",
+      "company": "Eurofins",
+      "location": "George Town, Penang, Malaysia",
+      "posted_at": "2026-12-02",
+      "found_date": "2026-12-02",
+      "url": "https://my.linkedin.com/jobs/view/monitoring-specialist-it-application-and-infrastructure-at-eurofins-4496595591?position=9&pageNum=0",
+      "score": 8,
+      "reason": "Eurofins is a major global life sciences testing enterprise with an internal IT application and infrastructure monitoring role that directly fits the candidate's background in Zabbix, Grafana, and SLA management.",
+      "bullets": [
+        "Replaced manual checks across 200+ jobs with automated Zabbix and Grafana monitoring, saving ~10 hours monthly and identifying critical failures before business impact.",
+        "Sustained 98%+ SLA compliance on incident management and cut SLA breaches by 93% year-over-year through proactive real-time ticket monitoring and early escalation frameworks.",
+        "Initiated structured daily morning service checks across critical jobs and system interfaces, ensuring high availability for enterprise applications and infrastructure."
+      ]
+    },
+    {
+      "id": "4494806852",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Senior Specialist, Digital Workplace",
+      "company": "DKSH",
+      "location": "Shah Alam, Selangor, Malaysia",
+      "posted_at": "2026-12-02",
+      "found_date": "2026-12-02",
+      "url": "https://my.linkedin.com/jobs/view/senior-specialist-digital-workplace-at-dksh-4494806852?position=6&pageNum=0",
+      "score": 7,
+      "reason": "DKSH is a multinational market expansion services provider with an internal digital workplace role aligning with the candidate's IT operations, service delivery, and automation skills.",
+      "bullets": [
+        "Engineered workflow and monitoring efficiencies using PowerShell, Python, and Zabbix/Grafana alerting, cutting incident response times and service interruptions in digital workplace environments.",
+        "Built comprehensive SOPs, knowledge bases, and L2 escalation frameworks that successfully reduced reliance on higher-tier support and improved overall SLA compliance.",
+        "Collaborated across global teams to maintain robust IT operations, automated patching schedules, and secure configuration baselines."
+      ]
+    },
     {
       "id": "4496368573",
       "source": "LinkedIn",
