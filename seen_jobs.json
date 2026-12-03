@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-02T03:21:35.902960+00:00",
+  "last_run_utc": "2026-12-03T03:35:05.523001+00:00",
   "seen": {
     "4495000653": {
       "status": "no_description",
@@ -935,9 +935,169 @@
       "source": "LinkedIn",
       "employer_type": "Enterprise Internal IT",
       "layoff_flag": false
+    },
+    "4497634307": {
+      "status": "matched_9",
+      "date": "2026-12-03",
+      "title": "Lead, IT Configuration and Asset Management",
+      "source": "LinkedIn"
+    },
+    "4497697578": {
+      "status": "matched_8",
+      "date": "2026-12-03",
+      "title": "Global Process Management Lead",
+      "source": "LinkedIn"
+    },
+    "4486315997": {
+      "status": "rejected_4",
+      "date": "2026-12-03",
+      "title": "Oracle EAM Maintenance Manager",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4496993676": {
+      "status": "matched_8",
+      "date": "2026-12-03",
+      "title": "Data Governance Manager",
+      "source": "LinkedIn"
+    },
+    "4496931522": {
+      "status": "matched_9",
+      "date": "2026-12-03",
+      "title": "Digital IT4IT Lead",
+      "source": "LinkedIn"
+    },
+    "4495167732": {
+      "status": "matched_8",
+      "date": "2026-12-03",
+      "title": "Advanced Service Delivery Specialist – Service Tools, AKA",
+      "source": "LinkedIn"
+    },
+    "4495177554": {
+      "status": "matched_8",
+      "date": "2026-12-03",
+      "title": "Information Technology Manager",
+      "source": "LinkedIn"
+    },
+    "4489691046": {
+      "status": "rejected_3",
+      "date": "2026-12-03",
+      "title": "Real Estate Physical Infrastructure SME Consultant",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
     }
   },
   "matched_jobs": [
+    {
+      "id": "4497634307",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Lead, IT Configuration and Asset Management",
+      "company": "Great Eastern",
+      "location": "Federal Territory of Kuala Lumpur, Malaysia",
+      "posted_at": "2026-12-03",
+      "found_date": "2026-12-03",
+      "url": "https://my.linkedin.com/jobs/view/lead-it-configuration-and-asset-management-at-great-eastern-4497634307?position=1&pageNum=0",
+      "score": 9,
+      "reason": "Great Eastern is a major enterprise insurance firm with an in-house IT structure, directly aligning with the candidate's IT configuration and asset management skillset.",
+      "bullets": [
+        "Led global IT asset discovery operations across extensive business units, matching the scale required for enterprise configuration management.",
+        "Integrated asset discovery data seamlessly into ServiceNow CMDB to enhance configuration item accuracy and service visibility.",
+        "Acted as a Subject Matter Expert providing guidance on asset lifecycles, baselines, and relation between discovery and CMDB repositories."
+      ]
+    },
+    {
+      "id": "4496931522",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Digital IT4IT Lead",
+      "company": "Castrol",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+      "posted_at": "2026-12-03",
+      "found_date": "2026-12-03",
+      "url": "https://my.linkedin.com/jobs/view/digital-it4it-lead-at-castrol-4496931522?position=5&pageNum=0",
+      "score": 9,
+      "reason": "Castrol is a global energy and manufacturing brand with internal digital IT operations, matching the candidate's IT service delivery and automation expertise.",
+      "bullets": [
+        "Sustained 98%+ SLA compliance on Incident Management over a full year while leading L2 support engineering teams.",
+        "Cut SLA breaches by 93% year-over-year through real-time ticket monitoring and early escalation triggers.",
+        "Automated daily interface checks using scripting and monitoring tools, preventing business disruptions and reducing manual overhead."
+      ]
+    },
+    {
+      "id": "4497697578",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Global Process Management Lead",
+      "company": "AXA Group Operations",
+      "location": "Puchong, Selangor, Malaysia",
+      "posted_at": "2026-12-03",
+      "found_date": "2026-12-03",
+      "url": "https://my.linkedin.com/jobs/view/global-process-management-lead-at-axa-group-operations-4497697578?position=2&pageNum=0",
+      "score": 8,
+      "reason": "AXA Group Operations is the internal shared services and IT backbone for AXA enterprise, fitting the candidate's process management and IT operations background.",
+      "bullets": [
+        "Reduced L3 dependency by creating robust standard operating procedures (SOPs), knowledge bases, and problem management workflows.",
+        "Established automated data quality monitoring and real-time ticket tracking to drive operational excellence and SLA compliance above 98%.",
+        "Replaced manual source checking with Zabbix and Grafana alerting to optimize monitoring efficiency across critical infrastructure jobs."
+      ]
+    },
+    {
+      "id": "4496993676",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Data Governance Manager",
+      "company": "DFI Retail Group",
+      "location": "Petaling Jaya, Selangor, Malaysia",
+      "posted_at": "2026-12-03",
+      "found_date": "2026-12-03",
+      "url": "https://my.linkedin.com/jobs/view/data-governance-manager-at-dfi-retail-group-4496993676?position=4&pageNum=0",
+      "score": 8,
+      "reason": "DFI Retail Group is a major multinational retail enterprise with internal IT and data governance functions, aligning well with the candidate's data quality and reconciliation experience.",
+      "bullets": [
+        "Implemented automated data quality monitoring with predefined thresholds to flag abnormal data volumes, inconsistencies, and data integrity issues.",
+        "Maintained rigorous data governance, reconciliation, and audit-readiness standards across large-scale enterprise user bases.",
+        "Leveraged advanced SQL and database skills across Oracle and SQL Server to ensure enterprise data accuracy."
+      ]
+    },
+    {
+      "id": "4495167732",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Advanced Service Delivery Specialist – Service Tools, AKA",
+      "company": "GE HealthCare",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+      "posted_at": "2026-12-03",
+      "found_date": "2026-12-03",
+      "url": "https://my.linkedin.com/jobs/view/advanced-service-delivery-specialist-%E2%80%93-service-tools-aka-at-ge-healthcare-4495167732?position=6&pageNum=0",
+      "score": 8,
+      "reason": "GE HealthCare is an enterprise medical technology company with internal service delivery functions matching the candidate's tool support and operational background.",
+      "bullets": [
+        "Maintained high SLA adherence and incident resolution standards for enterprise service tools and technical environments.",
+        "Cross-trained L2 engineers on full service operations and developed comprehensive knowledge bases to reduce escalation burdens.",
+        "Collaborated via REST APIs, Python, and PowerShell automation to streamline service integrations."
+      ]
+    },
+    {
+      "id": "4495177554",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Information Technology Manager",
+      "company": "Dialog Group Berhad",
+      "location": "Pengerang, Johore, Malaysia",
+      "posted_at": "2026-12-03",
+      "found_date": "2026-12-03",
+      "url": "https://my.linkedin.com/jobs/view/information-technology-manager-at-dialog-group-berhad-4495177554?position=7&pageNum=0",
+      "score": 8,
+      "reason": "Dialog Group Berhad is a prominent Malaysian energy and petroleum infrastructure enterprise with internal IT management requirements.",
+      "bullets": [
+        "Directed operational service reviews, security patching plans, and infrastructure maintenance schedules with minimal business disruption.",
+        "Built SOPs and structured daily morning service checks across critical infrastructure jobs and enterprise interfaces.",
+        "Leveraged enterprise Linux, Windows Server, and robust scripting automation to maintain robust IT operations."
+      ]
+    },
     {
       "id": "4496595591",
       "source": "LinkedIn",
