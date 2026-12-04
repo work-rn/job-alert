@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-03T03:35:05.523001+00:00",
+  "last_run_utc": "2026-12-04T03:01:01.076063+00:00",
   "seen": {
     "4495000653": {
       "status": "no_description",
@@ -987,9 +987,121 @@
       "source": "LinkedIn",
       "employer_type": "IT Vendor/Consultancy/Agency",
       "layoff_flag": false
+    },
+    "gcareer_3baf93075096": {
+      "status": "rejected_2",
+      "date": "2026-12-04",
+      "title": "Manager, Reconciliation M/F",
+      "source": "Company Career Site",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "gcareer_35038448f86f": {
+      "status": "rejected_1",
+      "date": "2026-12-04",
+      "title": "Careers at Shell | About Us",
+      "source": "Company Career Site",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": true
+    },
+    "gcareer_abe8b7bfb0d7": {
+      "status": "matched_8",
+      "date": "2026-12-04",
+      "title": "ServiceNow IT Asset Manager (Software and Hardware)",
+      "source": "Company Career Site"
+    },
+    "gcareer_5be04919fd8e": {
+      "status": "rejected_1",
+      "date": "2026-12-04",
+      "title": "Software Asset Management Jobs In Malaysia",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "gcareer_41a0d5179205": {
+      "status": "rejected_1",
+      "date": "2026-12-04",
+      "title": "Maybank Jobs",
+      "source": "Company Career Site",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "gcareer_b374b6cdeefc": {
+      "status": "rejected_1",
+      "date": "2026-12-04",
+      "title": "Career Opportunities | AIA Malaysia",
+      "source": "Company Career Site",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "gcareer_74534ebe7973": {
+      "status": "rejected_1",
+      "date": "2026-12-04",
+      "title": "Asset and wealth management",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4497116557": {
+      "status": "rejected_3",
+      "date": "2026-12-04",
+      "title": "Manager Asset Management",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4497107439": {
+      "status": "rejected_3",
+      "date": "2026-12-04",
+      "title": "SIAM Lead (Service Integration and Management Lead)",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4498126948": {
+      "status": "rejected_5",
+      "date": "2026-12-04",
+      "title": "Global Master Data Solution Expert",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4482057741": {
+      "status": "rejected_1",
+      "date": "2026-12-04",
+      "title": "Senior TM, UT/FA/REITs/E-Money, Custodian/PDS",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4488313659": {
+      "status": "rejected_2",
+      "date": "2026-12-04",
+      "title": "Quality Governance Specialist, Merchant Core Operations",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": true
     }
   },
   "matched_jobs": [
+    {
+      "id": "gcareer_abe8b7bfb0d7",
+      "source": "Company Career Site",
+      "employer_type": "Enterprise Internal IT",
+      "title": "ServiceNow IT Asset Manager (Software and Hardware)",
+      "company": "Celestica",
+      "location": "Malaysia",
+      "posted_at": "2026-12-04",
+      "found_date": "2026-12-04",
+      "url": "https://careers.celestica.com/job/Guindy%2C-Chennai-ServiceNow-IT-Asset-Manager-%28Software-and-Hardware%29-TN/1440307633/",
+      "score": 8,
+      "reason": "Celestica is an electronics manufacturing enterprise with in-house IT, and the role strongly matches the candidate's core expertise in ServiceNow ITAM, CMDB integration, and hardware/software asset lifecycle governance.",
+      "bullets": [
+        "Spearheaded global IT asset discovery across 700,000+ assets, partnering with ServiceNow teams to reconcile inventory into the CMDB and enhance hardware and software visibility.",
+        "Implemented proactive automated data quality monitoring and threshold alerting, eliminating inventory discrepancies to maintain continuous audit readiness.",
+        "Enforced ITAM governance and software license baselines while leading operational support teams to consistently exceed 98% SLA compliance."
+      ]
+    },
     {
       "id": "4497634307",
       "source": "LinkedIn",
