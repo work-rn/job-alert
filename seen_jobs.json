@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-06T02:14:00.302696+00:00",
+  "last_run_utc": "2026-12-07T02:20:26.224281+00:00",
   "seen": {
     "4495000653": {
       "status": "no_description",
@@ -1311,9 +1311,89 @@
       "source": "LinkedIn",
       "employer_type": "Enterprise Internal IT",
       "layoff_flag": false
+    },
+    "4498963949": {
+      "status": "rejected_4",
+      "date": "2026-12-07",
+      "title": "System Analyst",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4427815834": {
+      "status": "rejected_4",
+      "date": "2026-12-07",
+      "title": "Maintenance Project Manager",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4474776607": {
+      "status": "rejected_5",
+      "date": "2026-12-07",
+      "title": "Specialist, People Direct & Data",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4481908711": {
+      "status": "rejected_4",
+      "date": "2026-12-07",
+      "title": "Renewal Account Manager",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4433639827": {
+      "status": "rejected_5",
+      "date": "2026-12-07",
+      "title": "Regional Service Delivery Manager",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": true
+    },
+    "4498027487": {
+      "status": "rejected_4",
+      "date": "2026-12-07",
+      "title": "Information Technology Specialist",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4498019713": {
+      "status": "rejected_4",
+      "date": "2026-12-07",
+      "title": "Qliksense Specialist",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4498032314": {
+      "status": "matched_8",
+      "date": "2026-12-07",
+      "title": "Manager, Applications DevOps",
+      "source": "LinkedIn"
     }
   },
   "matched_jobs": [
+    {
+      "id": "4498032314",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Manager, Applications DevOps",
+      "company": "AHAM Asset Management Berhad",
+      "location": "WP. Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+      "posted_at": "2026-12-07",
+      "found_date": "2026-12-07",
+      "url": "https://my.linkedin.com/jobs/view/manager-applications-devops-at-aham-asset-management-berhad-4498032314?position=3&pageNum=0",
+      "score": 8,
+      "reason": "AHAM Asset Management Berhad is an internal financial services enterprise with no major layoff flags, and the DevOps/Applications role aligns well with the candidate's automation and infrastructure background.",
+      "bullets": [
+        "Architected and managed global IT asset discovery and infrastructure monitoring for ~700,000 assets utilizing enterprise automation frameworks and robust CI/CD pipelines.",
+        "Built automated monitoring and alerting solutions using Zabbix, Grafana, and PowerShell, eliminating manual checks and preventing critical failures before business escalation.",
+        "Streamlined application operations, patch management lifecycles, and deployment governance across Linux and Windows server environments."
+      ]
+    },
     {
       "id": "gcareer_f97089019241",
       "source": "Company Career Site",
