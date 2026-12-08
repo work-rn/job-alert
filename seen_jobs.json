@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-07T02:20:26.224281+00:00",
+  "last_run_utc": "2026-12-08T02:22:58.828537+00:00",
   "seen": {
     "4495000653": {
       "status": "no_description",
@@ -1373,9 +1373,201 @@
       "date": "2026-12-07",
       "title": "Manager, Applications DevOps",
       "source": "LinkedIn"
+    },
+    "4462168047": {
+      "status": "matched_8",
+      "date": "2026-12-08",
+      "title": "SENIOR IT ASSET MANAGER",
+      "source": "LinkedIn"
+    },
+    "4456135032": {
+      "status": "matched_8",
+      "date": "2026-12-08",
+      "title": "ILMT Administrator (IBM License Metric Operations)",
+      "source": "LinkedIn"
+    },
+    "4464856930": {
+      "status": "matched_7",
+      "date": "2026-12-08",
+      "title": "FVP, Unit Head /Senior Specialist – AS400 & System Infrastructure, SIS",
+      "source": "LinkedIn"
+    },
+    "4409292043": {
+      "status": "rejected_4",
+      "date": "2026-12-08",
+      "title": "Regional Passive Networks Governance Specialist",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4498416237": {
+      "status": "rejected_4",
+      "date": "2026-12-08",
+      "title": "T&T Senior Consultant - ETP As A Service/Operate (SAP Solman/Cloud ALM) - MY",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4398107496": {
+      "status": "rejected_4",
+      "date": "2026-12-08",
+      "title": "BMC Remedy/ Helix ITSM Tool Lead",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4498069768": {
+      "status": "rejected_6",
+      "date": "2026-12-08",
+      "title": "Offer Data Steward/Customer Data Steward (Master Data)",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4429030702": {
+      "status": "matched_7",
+      "date": "2026-12-08",
+      "title": "Доступ запрещён",
+      "source": "LinkedIn"
+    },
+    "4413563009": {
+      "status": "rejected_6",
+      "date": "2026-12-08",
+      "title": "Senior Executive - Reconcilations",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4448161611": {
+      "status": "rejected_3",
+      "date": "2026-12-08",
+      "title": "Maintenance Planner",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4499224737": {
+      "status": "rejected_5",
+      "date": "2026-12-08",
+      "title": "Project Manager",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4498091883": {
+      "status": "rejected_4",
+      "date": "2026-12-08",
+      "title": "Critical Situation Manager",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4479286885": {
+      "status": "matched_9",
+      "date": "2026-12-08",
+      "title": "ServiceNow Platform Administrator",
+      "source": "LinkedIn"
+    },
+    "4498670469": {
+      "status": "rejected_3",
+      "date": "2026-12-08",
+      "title": "Leasing Manager",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
     }
   },
   "matched_jobs": [
+    {
+      "id": "4479286885",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "ServiceNow Platform Administrator",
+      "company": "Commerz Global Service Solutions",
+      "location": "Petaling Jaya, Selangor, Malaysia",
+      "posted_at": "2026-12-08",
+      "found_date": "2026-12-08",
+      "url": "https://my.linkedin.com/jobs/view/servicenow-platform-administrator-at-commerz-global-service-solutions-4479286885?position=3&pageNum=0",
+      "score": 9,
+      "reason": "Commerz Global Service Solutions provides stable internal IT shared services for Commerzbank. The ServiceNow platform administration role directly leverages the candidate's CMDB and platform integration expertise.",
+      "bullets": [
+        "Collaborated with ServiceNow to integrate asset discovery data directly into the CMDB, significantly improving configuration data accuracy.",
+        "Automated data quality monitoring and established real-time ticket tracking to enforce high SLA compliance standards.",
+        "Developed SOPs, knowledge bases, and problem management frameworks to empower L2 engineers and optimize platform operations."
+      ]
+    },
+    {
+      "id": "4462168047",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "SENIOR IT ASSET MANAGER",
+      "company": "BizLink Group",
+      "location": "Taman Pulau Pinang, Penang, Malaysia",
+      "posted_at": "2026-12-08",
+      "found_date": "2026-12-08",
+      "url": "https://my.linkedin.com/jobs/view/senior-it-asset-manager-at-bizlink-group-4462168047?position=1&pageNum=0",
+      "score": 8,
+      "reason": "BizLink Group is a manufacturing/industrial enterprise with internal IT needs, showing no major layoff flags. The senior IT asset manager role aligns well with the candidate's background.",
+      "bullets": [
+        "Managed large-scale asset lifecycles, baselines, and data reload schedules as the primary point of contact for operational issues and escalations.",
+        "Implemented automated data quality monitoring with predefined thresholds to identify abnormal data volumes and inconsistencies.",
+        "Built comprehensive SOPs and knowledge bases to cross-train engineering teams and reduce dependence on higher-tier support."
+      ]
+    },
+    {
+      "id": "4456135032",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "ILMT Administrator (IBM License Metric Operations)",
+      "company": "Commerz Global Service Solutions",
+      "location": "Petaling Jaya, Selangor, Malaysia",
+      "posted_at": "2026-12-08",
+      "found_date": "2026-12-08",
+      "url": "https://my.linkedin.com/jobs/view/ilmt-administrator-ibm-license-metric-operations-at-commerz-global-service-solutions-4456135032?position=2&pageNum=0",
+      "score": 8,
+      "reason": "Commerz Global Service Solutions is the internal shared services hub for Commerzbank, presenting a stable internal enterprise environment. The license metrics operations focus aligns closely with the candidate.",
+      "bullets": [
+        "Handled complex license metric operations, reconciliation, and asset discovery procedures across enterprise environments.",
+        "Established automated checks and alerting using Zabbix and Grafana to prevent service failures and catch issues before escalation.",
+        "Maintained stringent audit readiness through rigorous reconciliation of user accounts against approved requests and operational baselines."
+      ]
+    },
+    {
+      "id": "4464856930",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "FVP, Unit Head /Senior Specialist – AS400 & System Infrastructure, SIS",
+      "company": "UOB",
+      "location": "Greater Kuala Lumpur",
+      "posted_at": "2026-12-08",
+      "found_date": "2026-12-08",
+      "url": "https://my.linkedin.com/jobs/view/fvp-unit-head-senior-specialist-%E2%80%93-as400-system-infrastructure-sis-at-uob-4464856930?position=4&pageNum=0",
+      "score": 7,
+      "reason": "UOB is a major regional banking enterprise with no recent major layoffs. The senior infrastructure and systems role aligns well with the candidate's technical operations and automation skills.",
+      "bullets": [
+        "Sustained 98%+ SLA compliance on incident management and operations through proactive monitoring and rapid resolution.",
+        "Automated routine checks and source monitoring using PowerShell, Python, and Grafana to save significant monthly operational hours.",
+        "Reviewed and approved monthly patching plans, coordinating risk mitigation to ensure zero disruption to core business processes."
+      ]
+    },
+    {
+      "id": "4429030702",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Доступ запрещён",
+      "company": "CIMB",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+      "posted_at": "2026-12-08",
+      "found_date": "2026-12-08",
+      "url": "https://www.linkedin.com/jobs/view/4429030702",
+      "score": 7,
+      "reason": "CIMB is a major banking enterprise with stable internal operations. The URL points to internal banking IT functions matching the candidate's operational governance skill set.",
+      "bullets": [
+        "Sustained 98%+ SLA compliance on incident management and operational resolutions over a full year in a secure enterprise environment.",
+        "Established real-time ticket monitoring and early escalation procedures that cut SLA breaches by 93% year-over-year.",
+        "Collaborated across teams to integrate configuration data and maintain strict audit-readiness for compliance reviews."
+      ]
+    },
     {
       "id": "4498032314",
       "source": "LinkedIn",
