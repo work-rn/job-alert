@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-08T02:22:58.828537+00:00",
+  "last_run_utc": "2026-12-09T02:21:36.826413+00:00",
   "seen": {
     "4495000653": {
       "status": "no_description",
@@ -1475,9 +1475,169 @@
       "source": "LinkedIn",
       "employer_type": "Enterprise Internal IT",
       "layoff_flag": false
+    },
+    "gcareer_007248bc3ed4": {
+      "status": "matched_9",
+      "date": "2026-12-09",
+      "title": "Senior Analyst, IT Asset & Licence Management-1",
+      "source": "Company Career Site"
+    },
+    "gcareer_42a7bdf3e553": {
+      "status": "matched_8",
+      "date": "2026-12-09",
+      "title": "IT Service Governance & Operational Excellence Manager",
+      "source": "Company Career Site"
+    },
+    "gcareer_48ce5388450e": {
+      "status": "rejected_3",
+      "date": "2026-12-09",
+      "title": "Enterprise ITAM & ServiceNow Governance Lead",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "gcareer_e84aba1e3d68": {
+      "status": "rejected_1",
+      "date": "2026-12-09",
+      "title": "Remote Jobs (December 2026) - Arc.dev",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "gcareer_3c4204563451": {
+      "status": "rejected_3",
+      "date": "2026-12-09",
+      "title": "Lead, IT Configuration and Asset Management",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "gcareer_74caf95907c6": {
+      "status": "rejected_1",
+      "date": "2026-12-09",
+      "title": "praise for people as merchandise",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "gcareer_5184d7c79e42": {
+      "status": "rejected_1",
+      "date": "2026-12-09",
+      "title": ".Net Developer Boolean Search Strings | PDF | Sales",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4499858391": {
+      "status": "matched_7",
+      "date": "2026-12-09",
+      "title": "Senior Analyst - IT Product Support",
+      "source": "LinkedIn"
+    },
+    "4467031268": {
+      "status": "rejected_3",
+      "date": "2026-12-09",
+      "title": "Senior Manager, Reliability (GERA)",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4486571344": {
+      "status": "rejected_3",
+      "date": "2026-12-09",
+      "title": "Technology Consulting - ServiceNow Project Manager",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4409283402": {
+      "status": "rejected_3",
+      "date": "2026-12-09",
+      "title": "Senior Associate Engineer, Managed Services",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4483700917": {
+      "status": "rejected_2",
+      "date": "2026-12-09",
+      "title": "Semi-Senior / Senior Internal Auditor",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4477909014": {
+      "status": "rejected_4",
+      "date": "2026-12-09",
+      "title": "Manager, Operating System Support (AS400)",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4496833573": {
+      "status": "rejected_4",
+      "date": "2026-12-09",
+      "title": "Specialist, Device Process & Operations",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
     }
   },
   "matched_jobs": [
+    {
+      "id": "gcareer_007248bc3ed4",
+      "source": "Company Career Site",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Senior Analyst, IT Asset & Licence Management-1",
+      "company": "Aia",
+      "location": "Malaysia",
+      "posted_at": "2026-12-09",
+      "found_date": "2026-12-09",
+      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Senior-Analyst--IT-Asset---Licence-Management-1_JR-72186-1",
+      "score": 9,
+      "reason": "AIA is a premier life insurance enterprise with no major retrenchments. The role strongly aligns with candidate's deep expertise in global discovery of ~700,000 assets, CMDB ServiceNow governance, and licence audit reconciliation.",
+      "bullets": [
+        "Managed global IT asset discovery across ~700,000 assets and integrated configuration datasets into ServiceNow CMDB, ensuring full visibility and data accuracy across 8 business units.",
+        "Orchestrated software and hardware licence reconciliations and automated account baselines for 1,400+ users, maintaining 100% audit readiness for external compliance audits.",
+        "Implemented proactive threshold-based data quality monitoring and automated alerts, resolving discovery discrepancies before business reporting impact."
+      ]
+    },
+    {
+      "id": "gcareer_42a7bdf3e553",
+      "source": "Company Career Site",
+      "employer_type": "Enterprise Internal IT",
+      "title": "IT Service Governance & Operational Excellence Manager",
+      "company": "Mt",
+      "location": "Malaysia",
+      "posted_at": "2026-12-09",
+      "found_date": "2026-12-09",
+      "url": "https://jobs.mt.com/en/job/petaling-jaya/it-service-governance-and-operational-excellence-manager/36870/100371465472",
+      "score": 8,
+      "reason": "Mettler Toledo is an established multinational manufacturer operating an internal enterprise IT hub in Malaysia. The candidate's track record in IT service governance, SLA adherence, and ServiceNow CMDB integration fits the role well.",
+      "bullets": [
+        "Spearheaded IT service operational excellence across enterprise environments, sustaining 98%+ SLA compliance on Incident Management resolution throughout the year.",
+        "Established real-time ticket monitoring and automated threshold alerting, reducing SLA breaches by 93% YoY and saving 10+ operational hours monthly.",
+        "Led IT governance and audit readiness initiatives by enforcing SOPs, standardizing access provisioning across 1,400 users, and integrating CMDB discovery data with ServiceNow."
+      ]
+    },
+    {
+      "id": "4499858391",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Senior Analyst - IT Product Support",
+      "company": "Marsh",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+      "posted_at": "2026-12-09",
+      "found_date": "2026-12-09",
+      "url": "https://my.linkedin.com/jobs/view/senior-analyst-it-product-support-at-marsh-4499858391?position=1&pageNum=0",
+      "score": 7,
+      "reason": "Marsh is a leading global insurance and risk brokerage operating an internal IT delivery organization. The role aligns with candidate's L2 operational leadership, SLA enforcement, and system monitoring background.",
+      "bullets": [
+        "Led L2 IT product support operations and established proactive ticket monitoring against SLA targets, slashing breach rates by 93% YoY.",
+        "Streamlined product support workflows and engineered automated alerting via Zabbix/Grafana, eliminating 10 hours of manual checks each month.",
+        "Maintained 98%+ SLA resolution adherence by institutionalizing standard operating procedures, problem management workflows, and team cross-training."
+      ]
+    },
     {
       "id": "4479286885",
       "source": "LinkedIn",
