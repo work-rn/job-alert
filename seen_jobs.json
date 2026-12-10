@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-09T02:21:36.826413+00:00",
+  "last_run_utc": "2026-12-10T02:53:35.211627+00:00",
   "seen": {
     "4495000653": {
       "status": "no_description",
@@ -1581,9 +1581,145 @@
       "source": "LinkedIn",
       "employer_type": "Enterprise Internal IT",
       "layoff_flag": false
+    },
+    "gcareer_a7c961e6f08f": {
+      "status": "rejected_1",
+      "date": "2026-12-10",
+      "title": "Google Dorks: A Beginner's Guide to Advanced Search",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "gcareer_a8600818e9a7": {
+      "status": "matched_9",
+      "date": "2026-12-10",
+      "title": "Senior Analyst, IT Asset & Licence Management-1",
+      "source": "Company Career Site"
+    },
+    "4500246000": {
+      "status": "rejected_4",
+      "date": "2026-12-10",
+      "title": "Engineer I - IT Systems",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": true
+    },
+    "4499088523": {
+      "status": "rejected_2",
+      "date": "2026-12-10",
+      "title": "Support Specialist L1, POS (Japanese Speaking, JLPT N1) - 1 Year Contract",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4499646346": {
+      "status": "rejected_4",
+      "date": "2026-12-10",
+      "title": "[GSD] Workday HCM Specialist – People Tech (Bangkok Based, relocation provided)",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4500625138": {
+      "status": "rejected_3",
+      "date": "2026-12-10",
+      "title": "Information Technology Operations Specialist",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4459679354": {
+      "status": "rejected_5",
+      "date": "2026-12-10",
+      "title": "IT Sourcing Specialist",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4483251826": {
+      "status": "rejected_5",
+      "date": "2026-12-10",
+      "title": "ITGC Compliance Manager",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4499376595": {
+      "status": "rejected_3",
+      "date": "2026-12-10",
+      "title": "Data Center Operations Manager",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": true
+    },
+    "4500244066": {
+      "status": "rejected_4",
+      "date": "2026-12-10",
+      "title": "Business Systems Executive",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4499637797": {
+      "status": "rejected_2",
+      "date": "2026-12-10",
+      "title": "Renewals Operations Team Lead",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4459174694": {
+      "status": "rejected_3",
+      "date": "2026-12-10",
+      "title": "Data Center Operations FTC, AWS Infrastructure Operations",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": true
+    },
+    "4474243560": {
+      "status": "rejected_6",
+      "date": "2026-12-10",
+      "title": "Systems Analyst",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4499376998": {
+      "status": "rejected_1",
+      "date": "2026-12-10",
+      "title": "Trust & Safety Associate - Japanese Speaker",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4489186857": {
+      "status": "rejected_4",
+      "date": "2026-12-10",
+      "title": "Associate Manager, Integrity (Compliance)",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
     }
   },
   "matched_jobs": [
+    {
+      "id": "gcareer_a8600818e9a7",
+      "source": "Company Career Site",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Senior Analyst, IT Asset & Licence Management-1",
+      "company": "Aia",
+      "location": "Malaysia",
+      "posted_at": "2026-12-10",
+      "found_date": "2026-12-10",
+      "url": "https://aia.wd3.myworkdayjobs.com/en-US/AIA-Digital/job/Senior-Analyst--IT-Asset---Licence-Management-1_JR-72186",
+      "score": 9,
+      "reason": "AIA is a premier life insurance enterprise with stable internal IT operations and no major layoffs. The role directly matches the candidate's core background in global asset discovery, CMDB integration, and license audit reconciliation.",
+      "bullets": [
+        "Governed global IT asset discovery across 700,000+ assets using BMC Discovery, integrating asset baselines directly into ServiceNow CMDB to drive data accuracy across 8 business units.",
+        "Executed software and hardware reconciliation workflows and data quality monitoring, mitigating licensing compliance risk and maintaining external audit readiness.",
+        "Advised business and technical stakeholders as SME on asset lifecycle management, SAM/HAM baselines, and automated threshold alerts to proactively eliminate configuration discrepancies."
+      ]
+    },
     {
       "id": "gcareer_007248bc3ed4",
       "source": "Company Career Site",
