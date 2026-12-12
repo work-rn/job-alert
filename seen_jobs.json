@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-11T02:50:41.795307+00:00",
+  "last_run_utc": "2026-12-12T02:51:48.270398+00:00",
   "seen": {
     "4495000653": {
       "status": "no_description",
@@ -1811,9 +1811,137 @@
       "source": "LinkedIn",
       "employer_type": "Enterprise Internal IT",
       "layoff_flag": true
+    },
+    "4492450944": {
+      "status": "matched_8",
+      "date": "2026-12-12",
+      "title": "IT License & Contract Manager",
+      "source": "LinkedIn"
+    },
+    "4500105426": {
+      "status": "rejected_3",
+      "date": "2026-12-12",
+      "title": "License Assurance Analyst",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4484172295": {
+      "status": "rejected_2",
+      "date": "2026-12-12",
+      "title": "DRSC Assurance - Software Asset Management (SAM) - Analyst (Fresh Graduates)",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4501343435": {
+      "status": "rejected_3",
+      "date": "2026-12-12",
+      "title": "Global IT Service Manager",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4492463636": {
+      "status": "rejected_4",
+      "date": "2026-12-12",
+      "title": "STS Vendor Master Data Management Initial Reviewer Specialist",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4501320525": {
+      "status": "rejected_2",
+      "date": "2026-12-12",
+      "title": "Information Technology Service Desk",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4469111525": {
+      "status": "rejected_1",
+      "date": "2026-12-12",
+      "title": "Financial Closing & Reporting Senior Specialist",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4501331878": {
+      "status": "rejected_3",
+      "date": "2026-12-12",
+      "title": "**Device42 Consultant | Application & Infrastructure Migration Lead**",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4492259503": {
+      "status": "rejected_4",
+      "date": "2026-12-12",
+      "title": "Mainframe Storage (EMC and IBM VTS),Group Technology & Digital",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4449655296": {
+      "status": "rejected_2",
+      "date": "2026-12-12",
+      "title": "Maximo Solution Architect",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4501384049": {
+      "status": "rejected_3",
+      "date": "2026-12-12",
+      "title": "Lead - Managed Services",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4500119494": {
+      "status": "rejected_5",
+      "date": "2026-12-12",
+      "title": "Assistant Vice President, Application Delivery, Compliance & Audit (Regional E-Surveillance & GCRS)",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4475428410": {
+      "status": "rejected_3",
+      "date": "2026-12-12",
+      "title": "Managed Services - Service Architect",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4492783650": {
+      "status": "rejected_5",
+      "date": "2026-12-12",
+      "title": "Digital Workspace Specialist (Contract)",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": true
     }
   },
   "matched_jobs": [
+    {
+      "id": "4492450944",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "IT License & Contract Manager",
+      "company": "Comet Plasma Control Technologies",
+      "location": "Penang, Penang, Malaysia",
+      "posted_at": "2026-12-12",
+      "found_date": "2026-12-12",
+      "url": "https://my.linkedin.com/jobs/view/it-license-contract-manager-at-comet-plasma-control-technologies-4492450944?position=1&pageNum=0",
+      "score": 8,
+      "reason": "Comet is a global industrial manufacturing firm with internal enterprise IT, and the role strongly matches the candidate's deep ITAM, licensing, and compliance background.",
+      "bullets": [
+        "Directed global IT asset discovery across 700,000+ assets, establishing authoritative baseline data to streamline software licensing and vendor contract negotiations.",
+        "Enforced strict account reconciliation and CMDB data governance, eliminating licensing discrepancies to achieve 100% audit readiness for external reviews.",
+        "Automated data monitoring and threshold alerts across enterprise systems, identifying licensing overages and mitigating compliance risk proactively."
+      ]
+    },
     {
       "id": "4467999544",
       "source": "LinkedIn",
