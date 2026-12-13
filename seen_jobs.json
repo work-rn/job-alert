@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-12T02:51:48.270398+00:00",
+  "last_run_utc": "2026-12-13T02:45:45.985152+00:00",
   "seen": {
     "4495000653": {
       "status": "no_description",
@@ -1921,9 +1921,137 @@
       "source": "LinkedIn",
       "employer_type": "Enterprise Internal IT",
       "layoff_flag": true
+    },
+    "4431483626": {
+      "status": "rejected_3",
+      "date": "2026-12-13",
+      "title": "T&T Consultant - Technology Strategy & Transformation (ServiceNow) - MY",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4485331067": {
+      "status": "rejected_4",
+      "date": "2026-12-13",
+      "title": "Senior Analyst Facility Management Digital Transformation",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4474133608": {
+      "status": "matched_8",
+      "date": "2026-12-13",
+      "title": "EUC Services Infra Lead",
+      "source": "LinkedIn"
+    },
+    "4449365679": {
+      "status": "rejected_2",
+      "date": "2026-12-13",
+      "title": "Senior Specialist Netting",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4466211000": {
+      "status": "rejected_3",
+      "date": "2026-12-13",
+      "title": "EY-P Global Data Officer",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4459186823": {
+      "status": "rejected_2",
+      "date": "2026-12-13",
+      "title": "Data Center Ops Director, Malaysia",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": true
+    },
+    "4475936797": {
+      "status": "rejected_3",
+      "date": "2026-12-13",
+      "title": "Data Center Site Manager/Supervisor",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4484578510": {
+      "status": "rejected_2",
+      "date": "2026-12-13",
+      "title": "Sr. Cost Analyst | 10026",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4431497459": {
+      "status": "rejected_3",
+      "date": "2026-12-13",
+      "title": "T&T Consultant/Senior Consultant - ETP As A Service/Operate (SAP GRC) - SEA",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4501712893": {
+      "status": "rejected_2",
+      "date": "2026-12-13",
+      "title": "Analyst, Asset Servicing",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4477142944": {
+      "status": "rejected_3",
+      "date": "2026-12-13",
+      "title": "MGR/AVP, Custody & Investment Operations, Technology & Operations",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4500563985": {
+      "status": "rejected_2",
+      "date": "2026-12-13",
+      "title": "Head of Strategic Partnerships & Infrastructure Monetization",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4492943938": {
+      "status": "rejected_2",
+      "date": "2026-12-13",
+      "title": "Pricing Analyst (Enterprise Business)",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4500564923": {
+      "status": "rejected_3",
+      "date": "2026-12-13",
+      "title": "Head of Strategy, Planning & Governance",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
     }
   },
   "matched_jobs": [
+    {
+      "id": "4474133608",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "EUC Services Infra Lead",
+      "company": "Nufarm",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+      "posted_at": "2026-12-13",
+      "found_date": "2026-12-13",
+      "url": "https://my.linkedin.com/jobs/view/euc-services-infra-lead-at-nufarm-4474133608?position=3&pageNum=0",
+      "score": 8,
+      "reason": "Nufarm is a global agricultural chemical enterprise with an internal IT department and stable operations. The EUC Services Infra Lead role strongly matches the candidate's background in L2 service leadership, incident management, ServiceNow CMDB integrations, and infrastructure patch governance.",
+      "bullets": [
+        "Directed global IT infrastructure and asset discovery across 700,000+ endpoints while sustaining a 98%+ SLA resolution rate across enterprise EUC and L2 operations.",
+        "Spearheaded ServiceNow CMDB data integrations, daily automated morning health checks, and patching governance to guarantee audit readiness and infrastructure visibility.",
+        "Optimized EUC support workflows and incident response, cutting SLA breaches by 93% and eliminating recurring L3 escalations through comprehensive SOPs and knowledge management."
+      ]
+    },
     {
       "id": "4492450944",
       "source": "LinkedIn",
