@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-13T02:45:45.985152+00:00",
+  "last_run_utc": "2026-12-14T02:55:44.920510+00:00",
   "seen": {
     "4495000653": {
       "status": "no_description",
@@ -2031,9 +2031,169 @@
       "source": "LinkedIn",
       "employer_type": "Enterprise Internal IT",
       "layoff_flag": false
+    },
+    "gcareer_946a2153d631": {
+      "status": "matched_9",
+      "date": "2026-12-14",
+      "title": "Senior Analyst, IT Asset & Licence Management-2",
+      "source": "Company Career Site"
+    },
+    "4500947024": {
+      "status": "rejected_4",
+      "date": "2026-12-14",
+      "title": "Assistant Manager, eProcurement and Change Management",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4431802426": {
+      "status": "rejected_3",
+      "date": "2026-12-14",
+      "title": "T&T Consultant - Technology Strategy & Transformation (ServiceNow) - MY",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4431801493": {
+      "status": "rejected_3",
+      "date": "2026-12-14",
+      "title": "T&T Consultant/Senior Consultant - ETP As A Service/Operate (SAP GRC) - SEA",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4432540081": {
+      "status": "matched_7",
+      "date": "2026-12-14",
+      "title": "Lead, Compute Infra Services",
+      "source": "LinkedIn"
+    },
+    "4500913006": {
+      "status": "rejected_2",
+      "date": "2026-12-14",
+      "title": "SAP Security Consultant",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4448746173": {
+      "status": "rejected_2",
+      "date": "2026-12-14",
+      "title": "MY-Technical Expert",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4432644010": {
+      "status": "rejected_3",
+      "date": "2026-12-14",
+      "title": "Sr Product Manager - Storage",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4500926764": {
+      "status": "matched_7",
+      "date": "2026-12-14",
+      "title": "IT Enterprise Architect",
+      "source": "LinkedIn"
+    },
+    "4500945012": {
+      "status": "rejected_4",
+      "date": "2026-12-14",
+      "title": "Process Improvement Analyst",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4499215634": {
+      "status": "rejected_5",
+      "date": "2026-12-14",
+      "title": "Principal IT Technologist",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": true
+    },
+    "4500937505": {
+      "status": "rejected_3",
+      "date": "2026-12-14",
+      "title": "Senior Manager - GRC/IT Infrastructure Security",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4500901852": {
+      "status": "rejected_3",
+      "date": "2026-12-14",
+      "title": "Digital Workplace Consultant",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4500936500": {
+      "status": "rejected_3",
+      "date": "2026-12-14",
+      "title": "Technical Support Manager",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
     }
   },
   "matched_jobs": [
+    {
+      "id": "gcareer_946a2153d631",
+      "source": "Company Career Site",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Senior Analyst, IT Asset & Licence Management-2",
+      "company": "Aia",
+      "location": "Malaysia",
+      "posted_at": "2026-12-14",
+      "found_date": "2026-12-14",
+      "url": "https://aia.wd3.myworkdayjobs.com/en-US/External/job/Senior-Analyst--IT-Asset---Licence-Management-2_JR-72185-1",
+      "score": 9,
+      "reason": "AIA is an established enterprise insurer with a stable in-house IT environment. The role directly matches the candidate's core background in global asset discovery, SAM/HAM, CMDB integration, and license compliance.",
+      "bullets": [
+        "Directed global IT asset discovery using BMC Discovery across 700,000+ assets, establishing authoritative baseline data for enterprise SAM, HAM, and CMDB governance.",
+        "Partnered with ServiceNow teams to seamlessly integrate asset discovery datasets into the enterprise CMDB, substantially elevating configuration accuracy and audit readiness.",
+        "Engineered automated data quality checks with predefined thresholds across 200+ jobs, proactively preventing reconciliation anomalies and ensuring continuous regulatory compliance."
+      ]
+    },
+    {
+      "id": "4432540081",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Lead, Compute Infra Services",
+      "company": "Singtel",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+      "posted_at": "17 hours ago",
+      "found_date": "2026-12-14",
+      "url": "https://www.linkedin.com/jobs/view/4432540081",
+      "score": 7,
+      "reason": "Singtel is a prominent regional telecommunications operator managing internal infrastructure via its KL Shared Services Centre with no major local layoffs. The candidate's track record in leading L2 operations, platform monitoring, and maintaining 98%+ SLA compliance fits this compute platform leadership post.",
+      "bullets": [
+        "Led high-performing L2 infrastructure support operations sustaining 98%+ SLA compliance on incident management and service availability across enterprise Linux and Windows environments.",
+        "Automated critical infrastructure monitoring using Zabbix and Grafana alerts across 200+ scheduled jobs, eliminating manual source checks and preempting mission-critical system failures.",
+        "Governed monthly OS and security patching execution across enterprise servers, mitigating business risk and preventing operational disruptions through rigorous change scheduling."
+      ]
+    },
+    {
+      "id": "4500926764",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "IT Enterprise Architect",
+      "company": "Great Eastern",
+      "location": "Federal Territory of Kuala Lumpur, Malaysia",
+      "posted_at": "2 hours ago",
+      "found_date": "2026-12-14",
+      "url": "https://www.linkedin.com/jobs/view/4500926764",
+      "score": 7,
+      "reason": "Great Eastern is a well-capitalized financial institution offering a stable internal enterprise IT setup. The responsibilities heavily leverage the candidate's core expertise in maintaining technology inventories, tracking asset lifecycles, and managing obsolescence risk.",
+      "bullets": [
+        "Maintained authoritative enterprise asset baselines for 700,000+ infrastructure and application components across 8 global business units, providing comprehensive visibility for architecture governance.",
+        "Integrated multi-source discovery data into ServiceNow CMDB to support Application Portfolio Management (APM), tracking technology lifecycles and mitigating technical debt risks.",
+        "Built automated data integrity monitoring and reporting frameworks across 200+ jobs, delivering accurate configuration insights to senior leadership and Architecture Review Boards."
+      ]
+    },
     {
       "id": "4474133608",
       "source": "LinkedIn",
