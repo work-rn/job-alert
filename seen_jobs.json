@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-14T02:55:44.920510+00:00",
+  "last_run_utc": "2026-12-15T02:42:54.458592+00:00",
   "seen": {
     "4495000653": {
       "status": "no_description",
@@ -2137,9 +2137,137 @@
       "source": "LinkedIn",
       "employer_type": "IT Vendor/Consultancy/Agency",
       "layoff_flag": false
+    },
+    "gcareer_ec5b21c66ee7": {
+      "status": "rejected_3",
+      "date": "2026-12-15",
+      "title": "IT Lead Asset Management - Job Search at foundit Indonesia",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "gcareer_c93f9d5e7bef": {
+      "status": "rejected_3",
+      "date": "2026-12-15",
+      "title": "ServiceNow CMDB Asset Management Specialist",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "gcareer_61806dbfa8b1": {
+      "status": "rejected_2",
+      "date": "2026-12-15",
+      "title": "Vrushali Mirajkar's Post",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4500351846": {
+      "status": "rejected_4",
+      "date": "2026-12-15",
+      "title": "CMDB Analyst",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4493660810": {
+      "status": "matched_8",
+      "date": "2026-12-15",
+      "title": "ESM Officer - PUCHONG",
+      "source": "LinkedIn"
+    },
+    "4459150858": {
+      "status": "rejected_5",
+      "date": "2026-12-15",
+      "title": "Senior Analyst - IT Service Continuity",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": true
+    },
+    "4500971717": {
+      "status": "rejected_4",
+      "date": "2026-12-15",
+      "title": "SAP SAP Security & GRC Sr Specialist",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4501938957": {
+      "status": "rejected_5",
+      "date": "2026-12-15",
+      "title": "Specialist – MDM",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4459145869": {
+      "status": "rejected_5",
+      "date": "2026-12-15",
+      "title": "Manager - IT Service Continuity",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": true
+    },
+    "4501408598": {
+      "status": "matched_8",
+      "date": "2026-12-15",
+      "title": "Executive, Business Monitoring",
+      "source": "LinkedIn"
+    },
+    "4501921888": {
+      "status": "rejected_5",
+      "date": "2026-12-15",
+      "title": "Assistant Manager/Manager, Technology Supervision",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4502204650": {
+      "status": "rejected_5",
+      "date": "2026-12-15",
+      "title": "Senior Analyst - IT Support",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
     }
   },
   "matched_jobs": [
+    {
+      "id": "4493660810",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "ESM Officer - PUCHONG",
+      "company": "AXA Group Operations",
+      "location": "Puchong, Selangor, Malaysia",
+      "posted_at": "8 hours ago",
+      "found_date": "2026-12-15",
+      "url": "https://www.linkedin.com/jobs/view/4493660810",
+      "score": 8,
+      "reason": "AXA Group Operations provides stable in-house technology operations for a leading global insurer, closely matching the candidate's L2 service delivery, SLA governance, and ServiceNow capabilities.",
+      "bullets": [
+        "Led global service support and incident management operations, achieving 98%+ SLA compliance and reducing annual SLA breaches by 93%.",
+        "Configured and integrated ServiceNow workflows and data certification routines to improve configuration accuracy and ensure platform performance.",
+        "Created standardized operational SOPs, knowledge bases, and automated monitoring thresholds to streamline L2 issue resolution and resolve recurring incidents."
+      ]
+    },
+    {
+      "id": "4501408598",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Executive, Business Monitoring",
+      "company": "AirAsia",
+      "location": "Sepang, Selangor, Malaysia",
+      "posted_at": "1 hour ago",
+      "found_date": "2026-12-15",
+      "url": "https://www.linkedin.com/jobs/view/4501408598",
+      "score": 8,
+      "reason": "AirAsia is a leading regional airline enterprise, and the role strongly aligns with the candidate's background in IT asset repositories, automated observability, and alerting governance.",
+      "bullets": [
+        "Governed full-lifecycle IT asset discovery across 700,000+ assets, integrating configuration data with CMDB repositories to optimize operational visibility.",
+        "Deployed automated monitoring and threshold alerting using Zabbix and Grafana across 200+ jobs, eliminating manual source checks and preempting incident escalations.",
+        "Monitored SLA performance and operational metrics in real time, sustaining 98%+ compliance and reducing annual breach rates by 93%."
+      ]
+    },
     {
       "id": "gcareer_946a2153d631",
       "source": "Company Career Site",
