@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-15T02:42:54.458592+00:00",
+  "last_run_utc": "2026-12-16T01:58:46.991974+00:00",
   "seen": {
     "4495000653": {
       "status": "no_description",
@@ -2229,9 +2229,129 @@
       "source": "LinkedIn",
       "employer_type": "Enterprise Internal IT",
       "layoff_flag": false
+    },
+    "gcareer_9bf58f1624e7": {
+      "status": "rejected_2",
+      "date": "2026-12-16",
+      "title": "Cybersecurity Careers & Job Opportunities",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "gcareer_de29d5206bf0": {
+      "status": "rejected_1",
+      "date": "2026-12-16",
+      "title": "inurl",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "gcareer_00312660ea39": {
+      "status": "rejected_2",
+      "date": "2026-12-16",
+      "title": "Vacancies - Mumbai",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "gcareer_e73f149d6815": {
+      "status": "rejected_2",
+      "date": "2026-12-16",
+      "title": "Careers",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4501436515": {
+      "status": "rejected_4",
+      "date": "2026-12-16",
+      "title": "Device42 Consultant",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4494124699": {
+      "status": "rejected_2",
+      "date": "2026-12-16",
+      "title": "Property Operations & Services Specialist (Contract)",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4467336405": {
+      "status": "rejected_3",
+      "date": "2026-12-16",
+      "title": "Data Center Facility Manager-Johor Bahru",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4502600505": {
+      "status": "rejected_3",
+      "date": "2026-12-16",
+      "title": "IT Business Analyst (Master Data Management) - Klang",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4501437555": {
+      "status": "rejected_5",
+      "date": "2026-12-16",
+      "title": "Senior Backup Engineer - Group Technology & Digital",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4484664199": {
+      "status": "matched_8",
+      "date": "2026-12-16",
+      "title": "Manager Business Applications",
+      "source": "LinkedIn"
+    },
+    "4502656416": {
+      "status": "rejected_4",
+      "date": "2026-12-16",
+      "title": "Senior Analyst Salesforce Data Steward",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4486039466": {
+      "status": "rejected_2",
+      "date": "2026-12-16",
+      "title": "Midrange Specialist Engineer (Japanese Speaker)",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": true
+    },
+    "4501447973": {
+      "status": "rejected_3",
+      "date": "2026-12-16",
+      "title": "ITAD Manager",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
     }
   },
   "matched_jobs": [
+    {
+      "id": "4484664199",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Manager Business Applications",
+      "company": "DKSH",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+      "posted_at": "10 hours ago",
+      "found_date": "2026-12-16",
+      "url": "https://www.linkedin.com/jobs/view/4484664199",
+      "score": 8,
+      "reason": "DKSH is an established global market expansion conglomerate with stable internal enterprise IT. The role strongly aligns with candidate strengths in incident management, SLA compliance, user access controls, audit readiness, and SOP development.",
+      "bullets": [
+        "Sustained 98%+ SLA compliance across critical enterprise incident workflows and reduced breach rates by 93% using automated monitoring and early triage.",
+        "Strengthened IT application governance and external audit readiness by reconciling ~40 user accounts monthly and enforcing robust change and patching schedules.",
+        "Reduced operational disruption and dependency on tier-3 support by authoring comprehensive SOPs, knowledge bases, and structured daily health checks across 200+ interfaces."
+      ]
+    },
     {
       "id": "4493660810",
       "source": "LinkedIn",
