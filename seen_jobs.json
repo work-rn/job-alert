@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-16T01:58:46.991974+00:00",
+  "last_run_utc": "2026-12-17T01:50:04.973893+00:00",
   "seen": {
     "4495000653": {
       "status": "no_description",
@@ -2331,9 +2331,153 @@
       "source": "LinkedIn",
       "employer_type": "IT Vendor/Consultancy/Agency",
       "layoff_flag": false
+    },
+    "4501112665": {
+      "status": "rejected_3",
+      "date": "2026-12-17",
+      "title": "Senior Executive Asset Management",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4491366437": {
+      "status": "rejected_5",
+      "date": "2026-12-17",
+      "title": "Technology Portfolio Management, Analyst",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4455404057": {
+      "status": "rejected_6",
+      "date": "2026-12-17",
+      "title": "Business Analyst- Service Entitlement",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4503069173": {
+      "status": "rejected_4",
+      "date": "2026-12-17",
+      "title": "Internal Process Auditor - Remote (ai)",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4501884133": {
+      "status": "rejected_3",
+      "date": "2026-12-17",
+      "title": "Building Management Executive",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4490193424": {
+      "status": "matched_8",
+      "date": "2026-12-17",
+      "title": "Digital Content Solution Specialist",
+      "source": "LinkedIn"
+    },
+    "4383484682": {
+      "status": "rejected_3",
+      "date": "2026-12-17",
+      "title": "[FinTech] 財務營運專員 Treasury Associate (Mandarin-speaking, night shift)",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4502119580": {
+      "status": "rejected_4",
+      "date": "2026-12-17",
+      "title": "Device42 Consultant",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4486864110": {
+      "status": "matched_7",
+      "date": "2026-12-17",
+      "title": "Lead Analyst Salesforce Data Cloud Hygiene",
+      "source": "LinkedIn"
+    },
+    "4494765945": {
+      "status": "rejected_4",
+      "date": "2026-12-17",
+      "title": "Sr. Analyst – WSO Reconciliation Services (EMEA/US Shift)",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4503069602": {
+      "status": "rejected_4",
+      "date": "2026-12-17",
+      "title": "Building Management System (BMS)- Engineer",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4501864720": {
+      "status": "rejected_4",
+      "date": "2026-12-17",
+      "title": "Oracle Primavera Unifier Consultant - Senior Associate",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4502142655": {
+      "status": "rejected_5",
+      "date": "2026-12-17",
+      "title": "Senior Executive - Reconcilations",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4502154115": {
+      "status": "rejected_5",
+      "date": "2026-12-17",
+      "title": "IT Audit Specialist",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
     }
   },
   "matched_jobs": [
+    {
+      "id": "4490193424",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Digital Content Solution Specialist",
+      "company": "FrieslandCampina",
+      "location": "Petaling Jaya, Selangor, Malaysia",
+      "posted_at": "14 hours ago",
+      "found_date": "2026-12-17",
+      "url": "https://www.linkedin.com/jobs/view/4490193424",
+      "score": 8,
+      "reason": "FrieslandCampina is an enterprise FMCG company managing digital asset management and platform integrations, closely aligning with the candidate's asset lifecycle, tool administration, and automation expertise.",
+      "bullets": [
+        "Managed global IT asset discovery and digital platform lifecycles across multiple business units and regions, ensuring high metadata accuracy and governance.",
+        "Implemented automated data quality monitoring and alerting using Zabbix and Grafana to catch platform failures and anomalies before business impact.",
+        "Collaborated with stakeholders and vendors to integrate asset data into centralized platforms, improving configuration visibility and service delivery."
+      ]
+    },
+    {
+      "id": "4486864110",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Lead Analyst Salesforce Data Cloud Hygiene",
+      "company": "Emerson",
+      "location": "Bayan Lepas, Penang, Malaysia",
+      "posted_at": "14 hours ago",
+      "found_date": "2026-12-17",
+      "url": "https://www.linkedin.com/jobs/view/4486864110",
+      "score": 7,
+      "reason": "Emerson is an industrial manufacturing enterprise hiring for enterprise data hygiene and Salesforce governance, matching the candidate's data quality, automation, and compliance background.",
+      "bullets": [
+        "Established enterprise data quality rules, validation logic, and automated monitoring to identify abnormal data volumes and ensure data integrity.",
+        "Reconciled user accounts and data streams against approved requests and regulatory compliance standards across large enterprise user bases.",
+        "Built automated scripting using PowerShell and Python to streamline data hygiene checks and operational reporting."
+      ]
+    },
     {
       "id": "4484664199",
       "source": "LinkedIn",
