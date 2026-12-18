@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-17T01:50:04.973893+00:00",
+  "last_run_utc": "2026-12-18T01:50:31.422283+00:00",
   "seen": {
     "4495000653": {
       "status": "no_description",
@@ -2439,9 +2439,129 @@
       "source": "LinkedIn",
       "employer_type": "IT Vendor/Consultancy/Agency",
       "layoff_flag": false
+    },
+    "gcareer_123c63131076": {
+      "status": "rejected_1",
+      "date": "2026-12-18",
+      "title": "Workday Early Career: Intern and Co-Op Programs",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4486860280": {
+      "status": "rejected_5",
+      "date": "2026-12-18",
+      "title": "Senior Analyst Salesforce Data Steward",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4503406719": {
+      "status": "rejected_4",
+      "date": "2026-12-18",
+      "title": "Executive, Master Data Management and Spend Reporting",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4470435029": {
+      "status": "rejected_1",
+      "date": "2026-12-18",
+      "title": "Real Estate Manager - APac",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4494998070": {
+      "status": "rejected_5",
+      "date": "2026-12-18",
+      "title": "Application Maintenance & Support Specialist – SAP Ariba (S2P/P2P)",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4499834247": {
+      "status": "rejected_5",
+      "date": "2026-12-18",
+      "title": "IT Operations Associate (Lead)",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": true
+    },
+    "4503414478": {
+      "status": "rejected_4",
+      "date": "2026-12-18",
+      "title": "Manager, Governance, Risk and Compliance",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4502489403": {
+      "status": "rejected_2",
+      "date": "2026-12-18",
+      "title": "Senior Vice President, Fund Services Operations",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": true
+    },
+    "4502354382": {
+      "status": "rejected_5",
+      "date": "2026-12-18",
+      "title": "IT Service Desk and Operations Associate (Lead)",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": true
+    },
+    "4502317728": {
+      "status": "rejected_5",
+      "date": "2026-12-18",
+      "title": "Information Technology Technical Support",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4502303940": {
+      "status": "matched_8",
+      "date": "2026-12-18",
+      "title": "Corporate IT Hub Manager",
+      "source": "LinkedIn"
+    },
+    "4396955374": {
+      "status": "rejected_3",
+      "date": "2026-12-18",
+      "title": "FinOps engineer",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4503441361": {
+      "status": "rejected_3",
+      "date": "2026-12-18",
+      "title": "Manager, Business Analysis",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
     }
   },
   "matched_jobs": [
+    {
+      "id": "4502303940",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Corporate IT Hub Manager",
+      "company": "Gebrüder Weiss",
+      "location": "Subang Jaya, Selangor, Malaysia",
+      "posted_at": "23 hours ago",
+      "found_date": "2026-12-18",
+      "url": "https://www.linkedin.com/jobs/view/4502303940",
+      "score": 8,
+      "reason": "Gebrüder Weiss is a premier global logistics provider with a stable internal IT hub and no recent layoffs. The role strongly aligns with the candidate's L2 leadership, ITSM service delivery, and operational governance background.",
+      "bullets": [
+        "Directed global IT operational support and L2 service delivery, maintaining 98%+ SLA compliance across mission-critical enterprise environments.",
+        "Standardized IT service management frameworks and operational SOPs, reducing reliance on L3 escalations and accelerating issue resolution.",
+        "Spearheaded automated infrastructure monitoring and health checks using Zabbix and Grafana, eliminating service failures and saving 10 hours monthly."
+      ]
+    },
     {
       "id": "4490193424",
       "source": "LinkedIn",
