@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-18T01:50:31.422283+00:00",
+  "last_run_utc": "2026-12-19T01:50:51.203736+00:00",
   "seen": {
     "4495000653": {
       "status": "no_description",
@@ -2541,9 +2541,185 @@
       "source": "LinkedIn",
       "employer_type": "Enterprise Internal IT",
       "layoff_flag": false
+    },
+    "gcareer_81a5d028729d": {
+      "status": "rejected_2",
+      "date": "2026-12-19",
+      "title": "it asset management Jobs in Malaysia | Careerjet",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "gcareer_4103113e1d55": {
+      "status": "rejected_2",
+      "date": "2026-12-19",
+      "title": "Software Auditor Jobs in Mutiara Damansara Selangor MY",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "gcareer_d6f2d732bc5c": {
+      "status": "rejected_2",
+      "date": "2026-12-19",
+      "title": "10 Servicenow Cmdb Jobs in Malaysia",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "gcareer_1bcf46006f67": {
+      "status": "rejected_2",
+      "date": "2026-12-19",
+      "title": "General Manager, Asset Information",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "gcareer_ec414b52f9b8": {
+      "status": "rejected_2",
+      "date": "2026-12-19",
+      "title": "Manager Software Asset Management Jobs in Maluri ...",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "gcareer_1ee6f3862d0a": {
+      "status": "matched_9",
+      "date": "2026-12-19",
+      "title": "Lead, IT Configuration and Asset Management",
+      "source": "Company Career Site"
+    },
+    "4502945817": {
+      "status": "rejected_4",
+      "date": "2026-12-19",
+      "title": "Device42 Consultant",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4502095528": {
+      "status": "rejected_5",
+      "date": "2026-12-19",
+      "title": "End User Compute Engineer",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4502094886": {
+      "status": "matched_8",
+      "date": "2026-12-19",
+      "title": "Lead, Technology Services",
+      "source": "LinkedIn"
+    },
+    "4503948469": {
+      "status": "matched_8",
+      "date": "2026-12-19",
+      "title": "Senior IT Service Manager – Change & Incident Governance",
+      "source": "LinkedIn"
+    },
+    "4502926160": {
+      "status": "rejected_5",
+      "date": "2026-12-19",
+      "title": "Digital GRC Lead",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4502059894": {
+      "status": "rejected_3",
+      "date": "2026-12-19",
+      "title": "Sr. End-User Computing (EUC) Engineer",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4503956599": {
+      "status": "rejected_4",
+      "date": "2026-12-19",
+      "title": "CMDB Analyst",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4502500304": {
+      "status": "matched_7",
+      "date": "2026-12-19",
+      "title": "Change Management Specialist",
+      "source": "LinkedIn"
     }
   },
   "matched_jobs": [
+    {
+      "id": "gcareer_1ee6f3862d0a",
+      "source": "Company Career Site",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Lead, IT Configuration and Asset Management",
+      "company": "Bebee",
+      "location": "Malaysia",
+      "posted_at": "2026-12-19",
+      "found_date": "2026-12-19",
+      "url": "https://bebee.com/my/jobs/lead-it-configuration-and-asset-management-great-eastern-kuala-lumpur--fj-2497547077",
+      "score": 9,
+      "reason": "Great Eastern is a premier regional insurance and financial institution with a stable enterprise IT organisation. The candidate's global asset discovery, CMDB integration, and lifecycle governance experience are an exact match for this IT configuration and asset leadership role.",
+      "bullets": [
+        "Governed enterprise IT asset discovery across 700,000+ assets and 8 global business units, partnering with ServiceNow to populate and maintain high-integrity CMDB baselines.",
+        "Engineered automated data-quality monitoring and threshold alerting, eliminating configuration data anomalies across 200+ data pipeline jobs.",
+        "Established CI lifecycle controls and reconciled user and infrastructure assets monthly, ensuring continuous compliance for annual IT external audits."
+      ]
+    },
+    {
+      "id": "4502094886",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Lead, Technology Services",
+      "company": "Touch 'n Go Group",
+      "location": "Federal Territory of Kuala Lumpur, Malaysia",
+      "posted_at": "16 hours ago",
+      "found_date": "2026-12-19",
+      "url": "https://www.linkedin.com/jobs/view/4502094886",
+      "score": 8,
+      "reason": "Touch 'n Go is Malaysia's dominant digital payment and mobility conglomerate. The candidate's strong incident management, L2 leadership, and operational monitoring background align well with this technology services coordination role.",
+      "bullets": [
+        "Led L2 support operations maintaining 98%+ SLA compliance on major incident management and resolution across 8 global business units.",
+        "Implemented proactive Zabbix and Grafana infrastructure monitoring, eliminating 10 hours of monthly manual checks and intercepting failures prior to operational impact.",
+        "Reduced incident SLA breaches by 93% year-over-year by establishing real-time tracking, proactive escalation frameworks, and robust SOPs."
+      ]
+    },
+    {
+      "id": "4503948469",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Senior IT Service Manager – Change & Incident Governance",
+      "company": "Commerz Global Service Solutions",
+      "location": "Petaling, Selangor, Malaysia",
+      "posted_at": "18 hours ago",
+      "found_date": "2026-12-19",
+      "url": "https://www.linkedin.com/jobs/view/4503948469",
+      "score": 8,
+      "reason": "Commerz Global Service Solutions is the internal shared services hub for Commerzbank AG. The candidate's background in incident governance, ServiceNow integration, and audit compliance aligns directly with bank-ready governance requirements.",
+      "bullets": [
+        "Collaborated with ServiceNow architects to translate operational and discovery requirements into structured CMDB quality gates and reporting interfaces.",
+        "Reduced incident escalation dependencies on senior engineering tiers by establishing standardized SOPs, problem management workflows, and cross-skilling programs.",
+        "Maintained rigorous change and patching governance by evaluating monthly security patching plans to mitigate conflict with critical banking operations."
+      ]
+    },
+    {
+      "id": "4502500304",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Change Management Specialist",
+      "company": "Tranglo",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+      "posted_at": "17 hours ago",
+      "found_date": "2026-12-19",
+      "url": "https://www.linkedin.com/jobs/view/4502500304",
+      "score": 7,
+      "reason": "Tranglo is a leading cross-border financial payments company. The candidate's background in change risk review, security patching approvals, and incident governance aligns with their ProdOps change governance needs.",
+      "bullets": [
+        "Reviewed and governed monthly enterprise patching and deployment schedules, rescheduling conflicting updates to protect production stability.",
+        "Instituted structured daily pre-flight service checks and proactive monitoring to verify deployment readiness and detect post-release anomalies before escalation.",
+        "Maintained full audit-readiness across account provisioning and IT operational changes, supporting annual external compliance audits without discrepancies."
+      ]
+    },
     {
       "id": "4502303940",
       "source": "LinkedIn",
