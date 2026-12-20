@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-19T01:50:51.203736+00:00",
+  "last_run_utc": "2026-12-20T01:44:25.153161+00:00",
   "seen": {
     "4495000653": {
       "status": "no_description",
@@ -2645,6 +2645,94 @@
       "date": "2026-12-19",
       "title": "Change Management Specialist",
       "source": "LinkedIn"
+    },
+    "gcareer_f3a57d28e0f0": {
+      "status": "rejected_3",
+      "date": "2026-12-20",
+      "title": "Software Auditor Jobs in Ampang Kuala Lumpur MY - Sep 2026",
+      "source": "Company Career Site",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "gcareer_45e0a9b7b1a2": {
+      "status": "rejected_1",
+      "date": "2026-12-20",
+      "title": "Manager Software Asset Management Jobs in Pantai ...",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4504308822": {
+      "status": "rejected_4",
+      "date": "2026-12-20",
+      "title": "Incident and Problem Management Support",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4433643711": {
+      "status": "rejected_2",
+      "date": "2026-12-20",
+      "title": "Product Manager - Software",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": true
+    },
+    "4504321195": {
+      "status": "rejected_3",
+      "date": "2026-12-20",
+      "title": "Storage Platform Engineer",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4502579742": {
+      "status": "rejected_3",
+      "date": "2026-12-20",
+      "title": "Data Center Site Manager/Supervisor",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4488193162": {
+      "status": "rejected_5",
+      "date": "2026-12-20",
+      "title": "Security & Vulnerability Management Lead Expert",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4488122983": {
+      "status": "rejected_4",
+      "date": "2026-12-20",
+      "title": "Sr Security Systems Engineer",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": true
+    },
+    "4504319254": {
+      "status": "rejected_4",
+      "date": "2026-12-20",
+      "title": "ServiceNow Engineer (Forms & Ansible Integration)",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4495815418": {
+      "status": "rejected_1",
+      "date": "2026-12-20",
+      "title": "Manager, Group Consolidation & Reporting",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4479759616": {
+      "status": "rejected_1",
+      "date": "2026-12-20",
+      "title": "Finance Analyst",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
     }
   },
   "matched_jobs": [
