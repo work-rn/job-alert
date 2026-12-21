@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-20T01:44:25.153161+00:00",
+  "last_run_utc": "2026-12-21T02:13:50.219774+00:00",
   "seen": {
     "4495000653": {
       "status": "no_description",
@@ -2733,9 +2733,121 @@
       "source": "LinkedIn",
       "employer_type": "Enterprise Internal IT",
       "layoff_flag": false
+    },
+    "gcareer_ccb74dc639d3": {
+      "status": "rejected_1",
+      "date": "2026-12-21",
+      "title": "MOHD KHIRULERWAN BIN ABD RAHMAN - FREELANCE",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "gcareer_9db14e617fb3": {
+      "status": "rejected_4",
+      "date": "2026-12-21",
+      "title": "IT Asset Labs",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "gcareer_2f0f52cff150": {
+      "status": "rejected_1",
+      "date": "2026-12-21",
+      "title": "Siti H Jamalludin - Assai Software Services B.V.",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "gcareer_6cb0d4b4e66c": {
+      "status": "matched_9",
+      "date": "2026-12-21",
+      "title": "Senior Analyst, IT Asset & Licence Management-2",
+      "source": "Company Career Site"
+    },
+    "4493710733": {
+      "status": "matched_9",
+      "date": "2026-12-21",
+      "title": "Senior Analyst, IT Asset & License Management",
+      "source": "LinkedIn"
+    },
+    "4472060777": {
+      "status": "rejected_2",
+      "date": "2026-12-21",
+      "title": "Senior Team Member, Net Asset Valuation",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4502838217": {
+      "status": "rejected_3",
+      "date": "2026-12-21",
+      "title": "Senior Customer Success Manager",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": true
+    },
+    "4447690245": {
+      "status": "rejected_4",
+      "date": "2026-12-21",
+      "title": "Associate Director, Storage and Backup Management",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4502840200": {
+      "status": "rejected_2",
+      "date": "2026-12-21",
+      "title": "Contract Manager",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": true
+    },
+    "4503615981": {
+      "status": "rejected_4",
+      "date": "2026-12-21",
+      "title": "End User Compute Engineer",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
     }
   },
   "matched_jobs": [
+    {
+      "id": "gcareer_6cb0d4b4e66c",
+      "source": "Company Career Site",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Senior Analyst, IT Asset & Licence Management-2",
+      "company": "Aia",
+      "location": "Malaysia",
+      "posted_at": "2026-12-21",
+      "found_date": "2026-12-21",
+      "url": "https://aia.wd3.myworkdayjobs.com/en-US/AIA-Digital/job/Senior-Analyst--IT-Asset---Licence-Management-2_JR-72185",
+      "score": 9,
+      "reason": "AIA is a premier insurance corporation with stable internal IT operations and no recent major retrenchments. The role directly matches the candidate's core expertise in asset discovery, SAM/HAM lifecycle governance, and ServiceNow CMDB integrity.",
+      "bullets": [
+        "Governed global IT asset discovery for ~700,000 assets across 8 business units, collaborating with ServiceNow teams to ensure CMDB configuration accuracy and audit readiness.",
+        "Engineered automated data quality checks and real-time incident monitoring, slashing annual SLA breaches by 93% and maintaining 98%+ resolution compliance.",
+        "Reconciled monthly provisioning records across 1,400+ enterprise users and governed patch deployment schedules to eliminate compliance gaps ahead of external audits."
+      ]
+    },
+    {
+      "id": "4493710733",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Senior Analyst, IT Asset & License Management",
+      "company": "AIA Digital+",
+      "location": "WP. Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+      "posted_at": "11 hours ago",
+      "found_date": "2026-12-21",
+      "url": "https://www.linkedin.com/jobs/view/4493710733",
+      "score": 9,
+      "reason": "AIA Digital+ represents internal shared IT services for an established life insurer, passing employer stability criteria. The candidate's background in large-scale asset discovery, ServiceNow CMDB reconciliation, and audit governance is an exceptional fit.",
+      "bullets": [
+        "Led global discovery across ~700,000 multi-regional assets, integrating discovery feeds into ServiceNow CMDB to drive end-to-end SAM and HAM data integrity.",
+        "Implemented proactive automated data quality monitoring and threshold alerting, reducing manual inspection overhead by 10 hours monthly while preventing data discrepancies.",
+        "Oversaw account reconciliations and lifecycle governance for 1,400+ users, maintaining strict compliance with internal security baselines and external audit standards."
+      ]
+    },
     {
       "id": "gcareer_1ee6f3862d0a",
       "source": "Company Career Site",
