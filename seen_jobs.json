@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-21T02:13:50.219774+00:00",
+  "last_run_utc": "2026-12-22T01:58:09.834174+00:00",
   "seen": {
     "4495000653": {
       "status": "no_description",
@@ -2809,9 +2809,129 @@
       "source": "LinkedIn",
       "employer_type": "Enterprise Internal IT",
       "layoff_flag": false
+    },
+    "gcareer_dfd266eba612": {
+      "status": "rejected_1",
+      "date": "2026-12-22",
+      "title": "Started new job at Damex Digital Ltd.",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "gcareer_7e9103d5ded2": {
+      "status": "rejected_2",
+      "date": "2026-12-22",
+      "title": "https://hp.wd5.myworkdayjobs.com/ms-MY/ExternalCar...",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": true
+    },
+    "gcareer_2a3ba04345d0": {
+      "status": "matched_8",
+      "date": "2026-12-22",
+      "title": "IT Asset Manager - Myworkdayjobs.com",
+      "source": "Company Career Site"
+    },
+    "gcareer_86487b522437": {
+      "status": "rejected_2",
+      "date": "2026-12-22",
+      "title": "Strategic Procurement Account Lead - Myworkdayjobs.com",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": true
+    },
+    "4503643133": {
+      "status": "rejected_5",
+      "date": "2026-12-22",
+      "title": "IT Portfolio & Strategy Manager",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4503628689": {
+      "status": "rejected_2",
+      "date": "2026-12-22",
+      "title": "Systems Manager (AS400) MY881257",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4504540779": {
+      "status": "rejected_3",
+      "date": "2026-12-22",
+      "title": "Senior Manager, ITSM ServiceNow",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4503638471": {
+      "status": "rejected_3",
+      "date": "2026-12-22",
+      "title": "Technical Project Lead",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4503656065": {
+      "status": "rejected_3",
+      "date": "2026-12-22",
+      "title": "Director, FSS Digital Asset Operations COE (Singapore, Malaysia)",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4495589715": {
+      "status": "rejected_2",
+      "date": "2026-12-22",
+      "title": "Head of Operations",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4504542788": {
+      "status": "rejected_1",
+      "date": "2026-12-22",
+      "title": "EMEA & APAC Real Estate and Facilities Management Lead",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4503657293": {
+      "status": "rejected_1",
+      "date": "2026-12-22",
+      "title": "Executive Facilities Management",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4503628652": {
+      "status": "rejected_4",
+      "date": "2026-12-22",
+      "title": "Senior Specialist ERM & BCM",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
     }
   },
   "matched_jobs": [
+    {
+      "id": "gcareer_2a3ba04345d0",
+      "source": "Company Career Site",
+      "employer_type": "Enterprise Internal IT",
+      "title": "IT Asset Manager - Myworkdayjobs.com",
+      "company": "Ffpar",
+      "location": "Malaysia",
+      "posted_at": "2026-12-22",
+      "found_date": "2026-12-22",
+      "url": "https://ffpar.wd108.myworkdayjobs.com/External/job/IT-Asset-Manager_JR100612/apply",
+      "score": 8,
+      "reason": "Ffpar (dsm-firmenich/Firmenich) is a leading fragrance and ingredients enterprise running internal IT operations with no major local retrenchments. The IT Asset Manager position directly matches the candidate's core background in global asset discovery, ServiceNow CMDB integration, and lifecycle governance.",
+      "bullets": [
+        "Directed global IT asset discovery across 700,000+ assets across 8 global business units via BMC Discovery, integrating baseline data into ServiceNow CMDB to maximize configuration accuracy.",
+        "Implemented automated data quality monitoring with threshold-based alerting to eliminate data inconsistencies, ensuring continuous asset lifecycle integrity and 98%+ incident SLA compliance.",
+        "Governed monthly account reconciliations and lifecycle baselines across a 1,400-user footprint, keeping enterprise IT asset records audit-ready for annual external reviews."
+      ]
+    },
     {
       "id": "gcareer_6cb0d4b4e66c",
       "source": "Company Career Site",
