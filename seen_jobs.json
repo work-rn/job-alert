@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-22T01:58:09.834174+00:00",
+  "last_run_utc": "2026-12-23T01:57:07.549425+00:00",
   "seen": {
     "4495000653": {
       "status": "no_description",
@@ -2911,9 +2911,121 @@
       "source": "LinkedIn",
       "employer_type": "Enterprise Internal IT",
       "layoff_flag": false
+    },
+    "4503533657": {
+      "status": "rejected_4",
+      "date": "2026-12-23",
+      "title": "HO Methods and Tools",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": true
+    },
+    "4505148943": {
+      "status": "rejected_3",
+      "date": "2026-12-23",
+      "title": "Senior Change and Release Management Specialist",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4504450227": {
+      "status": "rejected_6",
+      "date": "2026-12-23",
+      "title": "Assistant Manager, Cloud & DC Infrastructure",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4504434413": {
+      "status": "rejected_5",
+      "date": "2026-12-23",
+      "title": "Digital Workplace Solutions, Senior Manager",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4505161159": {
+      "status": "rejected_2",
+      "date": "2026-12-23",
+      "title": "EFFICIENCY AND BUSINESS OPTIMIZATION LEAD",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4504431383": {
+      "status": "rejected_1",
+      "date": "2026-12-23",
+      "title": "Senior Executive, Estate Management – Greater China Portfolio",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4505124982": {
+      "status": "rejected_5",
+      "date": "2026-12-23",
+      "title": "Senior GRC Analyst",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4385044406": {
+      "status": "rejected_3",
+      "date": "2026-12-23",
+      "title": "Technology Consulting - Lead Developer (ServiceNow)",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": true
+    },
+    "4463351345": {
+      "status": "rejected_1",
+      "date": "2026-12-23",
+      "title": "Sub-Regional Workplace Manager – APAC",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4504411702": {
+      "status": "matched_9",
+      "date": "2026-12-23",
+      "title": "Manager, IT Service Management",
+      "source": "LinkedIn"
+    },
+    "4503146525": {
+      "status": "rejected_3",
+      "date": "2026-12-23",
+      "title": "Critist Manager-Japanese",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4385040720": {
+      "status": "rejected_2",
+      "date": "2026-12-23",
+      "title": "Technology Consulting - OT Security, Senior Associate/Associate",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": true
     }
   },
   "matched_jobs": [
+    {
+      "id": "4504411702",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Manager, IT Service Management",
+      "company": "AIG",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+      "posted_at": "20 hours ago",
+      "found_date": "2026-12-23",
+      "url": "https://www.linkedin.com/jobs/view/4504411702",
+      "score": 9,
+      "reason": "AIG is a leading global insurer offering internal enterprise IT stability with no major layoff flags. The PCaaS Device Lifecycle role aligns perfectly with the candidate's deep expertise in ITAM, ServiceNow CMDB integration, and SLA governance.",
+      "bullets": [
+        "Governed end-to-end device and asset lifecycles across 700,000 global endpoints, driving automated discovery and baselining to maintain audit-ready accuracy in ServiceNow CMDB.",
+        "Partnered with cross-functional vendors and internal teams (ITAM, Service Desk, Information Security) to enforce lifecycle RACI standards and maintain a 98%+ SLA compliance rate.",
+        "Eliminated operational bottlenecks and manual reconciliation by instituting automated data health checks and real-time incident alerting, cutting SLA breaches by 93% year-over-year."
+      ]
+    },
     {
       "id": "gcareer_2a3ba04345d0",
       "source": "Company Career Site",
