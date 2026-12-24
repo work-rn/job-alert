@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-23T01:57:07.549425+00:00",
+  "last_run_utc": "2026-12-24T01:57:56.460370+00:00",
   "seen": {
     "4495000653": {
       "status": "no_description",
@@ -3005,9 +3005,137 @@
       "source": "LinkedIn",
       "employer_type": "IT Vendor/Consultancy/Agency",
       "layoff_flag": true
+    },
+    "4504657038": {
+      "status": "rejected_4",
+      "date": "2026-12-24",
+      "title": "Device42 Consultant",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4504664627": {
+      "status": "rejected_4",
+      "date": "2026-12-24",
+      "title": "Device42 Consultant/CMDB",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4504659758": {
+      "status": "rejected_4",
+      "date": "2026-12-24",
+      "title": "Device42 Consultant/CMDB",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4504685896": {
+      "status": "matched_8",
+      "date": "2026-12-24",
+      "title": "Service Now Enterprise Application Development Engineer",
+      "source": "LinkedIn"
+    },
+    "4504678726": {
+      "status": "rejected_3",
+      "date": "2026-12-24",
+      "title": "Facilities Manager (Cyberjaya)",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4504649323": {
+      "status": "rejected_4",
+      "date": "2026-12-24",
+      "title": "Device42 Consultant",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4504676166": {
+      "status": "matched_7",
+      "date": "2026-12-24",
+      "title": "Digital Third-Party Risk Manager",
+      "source": "LinkedIn"
+    },
+    "4504672370": {
+      "status": "matched_7",
+      "date": "2026-12-24",
+      "title": "Digital Supply Chain Analyst",
+      "source": "LinkedIn"
+    },
+    "4493959844": {
+      "status": "rejected_6",
+      "date": "2026-12-24",
+      "title": "Manager, Ariba Functional Specialist, Procurement Digital Transformation",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4505969467": {
+      "status": "rejected_3",
+      "date": "2026-12-24",
+      "title": "Facilities Manager (Cyberjaya)",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
     }
   },
   "matched_jobs": [
+    {
+      "id": "4504685896",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Service Now Enterprise Application Development Engineer",
+      "company": "Intel",
+      "location": "Taman Pulau Pinang, Penang, Malaysia",
+      "posted_at": "9 hours ago",
+      "found_date": "2026-12-24",
+      "url": "https://www.linkedin.com/jobs/view/4504685896",
+      "score": 8,
+      "reason": "Intel is a major enterprise operating internal IT infrastructure, and the role requires ServiceNow integration and enterprise platform engineering which strongly aligns with the candidate's automation and platform skills.",
+      "bullets": [
+        "Architected and deployed robust integrations between enterprise service management platforms like ServiceNow and diverse downstream databases, ensuring high data reliability and seamless CI/CD execution.",
+        "Engineered automated monitoring and alerting mechanisms across enterprise environments using advanced scripting and REST APIs, significantly cutting incident resolution times and reducing SLA breaches.",
+        "Managed complex platform lifecycle tasks including version upgrades and patch deployment plans, coordinating across cross-functional teams to minimize operational risks and maintain compliance."
+      ]
+    },
+    {
+      "id": "4504676166",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Digital Third-Party Risk Manager",
+      "company": "Castrol",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+      "posted_at": "15 hours ago",
+      "found_date": "2026-12-24",
+      "url": "https://www.linkedin.com/jobs/view/4504676166",
+      "score": 7,
+      "reason": "Castrol operates as an internal enterprise business within the manufacturing and energy sectors, and the role involves digital governance, third-party risk, and security compliance matching IT operations governance.",
+      "bullets": [
+        "Applied rigorous governance and compliance frameworks to manage IT infrastructure and third-party operational risks, ensuring complete alignment with enterprise security baselines.",
+        "Collaborated with cross-functional digital teams to gather audit evidence, maintain compliance registers, and support seamless operational transitions and system integrations.",
+        "Streamlined audit readiness processes by reconciling provisioning records, reviewing monthly patch schedules, and maintaining meticulous documentation across enterprise systems."
+      ]
+    },
+    {
+      "id": "4504672370",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Digital Supply Chain Analyst",
+      "company": "Castrol",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+      "posted_at": "15 hours ago",
+      "found_date": "2026-12-24",
+      "url": "https://www.linkedin.com/jobs/view/4504672370",
+      "score": 7,
+      "reason": "Castrol is an internal enterprise organization in the manufacturing sector, and the supply chain digital governance role aligns well with the candidate's strong analytical, process, and operational compliance background.",
+      "bullets": [
+        "Provided robust analytical and governance support for digital supply chain platforms, ensuring strict adherence to internal controls, risk management, and compliance standards.",
+        "Maintained comprehensive risk registers and tracked remediation milestones to ensure digital platforms and supply chain applications remained audit-ready and fully operational.",
+        "Implemented structured daily service checks and automated monitoring protocols across critical business interfaces to proactively detect and resolve operational discrepancies."
+      ]
+    },
     {
       "id": "4504411702",
       "source": "LinkedIn",
