@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-24T01:57:56.460370+00:00",
+  "last_run_utc": "2026-12-25T01:57:23.570551+00:00",
   "seen": {
     "4495000653": {
       "status": "no_description",
@@ -3079,9 +3079,129 @@
       "source": "LinkedIn",
       "employer_type": "IT Vendor/Consultancy/Agency",
       "layoff_flag": false
+    },
+    "gcareer_5f6a260d7d6f": {
+      "status": "rejected_2",
+      "date": "2026-12-25",
+      "title": "Configuration Management with 5 | Position Closed",
+      "source": "Company Career Site",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4504969995": {
+      "status": "rejected_3",
+      "date": "2026-12-25",
+      "title": "Change Manager",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4481754403": {
+      "status": "rejected_4",
+      "date": "2026-12-25",
+      "title": "GBS Pillar Leader - Process Optimisation",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4477515881": {
+      "status": "rejected_3",
+      "date": "2026-12-25",
+      "title": "Support Manager II, Finance Systems",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": true
+    },
+    "4489087014": {
+      "status": "rejected_2",
+      "date": "2026-12-25",
+      "title": "Sr. Mgr, Asia Logistics Automation Maintenance",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4493395807": {
+      "status": "rejected_5",
+      "date": "2026-12-25",
+      "title": "Manager, Global Data Governance, Compliance & Literacy",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4504203606": {
+      "status": "matched_8",
+      "date": "2026-12-25",
+      "title": "Cloud Operations Lead",
+      "source": "LinkedIn"
+    },
+    "4490325738": {
+      "status": "rejected_2",
+      "date": "2026-12-25",
+      "title": "Mobile Devices Portfolio & Partnerships Specialist 1",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4482474736": {
+      "status": "rejected_2",
+      "date": "2026-12-25",
+      "title": "Logistics Technician",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": true
+    },
+    "4506150406": {
+      "status": "rejected_4",
+      "date": "2026-12-25",
+      "title": "Associate, HR System Admin",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4504974301": {
+      "status": "rejected_3",
+      "date": "2026-12-25",
+      "title": "Head of Data Platform & Governance",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4494497499": {
+      "status": "rejected_1",
+      "date": "2026-12-25",
+      "title": "Senior Executive – Property & Asset Management",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4504947762": {
+      "status": "rejected_3",
+      "date": "2026-12-25",
+      "title": "AI SECURITY & GOVERNANCE SPECIALIST",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
     }
   },
   "matched_jobs": [
+    {
+      "id": "4504203606",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Cloud Operations Lead",
+      "company": "Johnson Matthey",
+      "location": "Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia",
+      "posted_at": "14 hours ago",
+      "found_date": "2026-12-25",
+      "url": "https://www.linkedin.com/jobs/view/4504203606",
+      "score": 8,
+      "reason": "Johnson Matthey operates an internal IT shared services hub, and the Cloud Operations Lead role aligns closely with the candidate's L2 leadership, incident/problem management, SLA enforcement, and patching governance.",
+      "bullets": [
+        "Led operational service delivery across ~700,000 hybrid assets, sustaining a 98%+ SLA compliance rate on incident and request resolution globally.",
+        "Spearheaded incident and problem governance by establishing automated alerting and SOPs, driving a 93% year-over-year reduction in SLA breaches.",
+        "Governed monthly infrastructure patching plans and release schedules across 200+ jobs, mitigating operational risks and ensuring continuous cloud service availability."
+      ]
+    },
     {
       "id": "4504685896",
       "source": "LinkedIn",
