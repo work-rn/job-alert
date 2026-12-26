@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-25T01:57:23.570551+00:00",
+  "last_run_utc": "2026-12-26T01:53:29.408469+00:00",
   "seen": {
     "4495000653": {
       "status": "no_description",
@@ -3181,9 +3181,97 @@
       "source": "LinkedIn",
       "employer_type": "IT Vendor/Consultancy/Agency",
       "layoff_flag": false
+    },
+    "4454242959": {
+      "status": "rejected_5",
+      "date": "2026-12-26",
+      "title": "AT Senior IP Security Engineer",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4498296167": {
+      "status": "rejected_6",
+      "date": "2026-12-26",
+      "title": "Storage Engineer",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4506355651": {
+      "status": "rejected_4",
+      "date": "2026-12-26",
+      "title": "Senior SCCM/MECM Engineer(US Hours 8pm - 5am)",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4497521216": {
+      "status": "rejected_4",
+      "date": "2026-12-26",
+      "title": "Manager, Network & Inventory Governance",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4497112260": {
+      "status": "rejected_5",
+      "date": "2026-12-26",
+      "title": "Procurement Associate, Corporate IT (MY)",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4497315420": {
+      "status": "matched_8",
+      "date": "2026-12-26",
+      "title": "Data Center Site Technical Lead",
+      "source": "LinkedIn"
+    },
+    "4454738863": {
+      "status": "rejected_3",
+      "date": "2026-12-26",
+      "title": "T&T Consultant - ETP As A Service/Operate (SFDC Developer/SFDC Admin) - MY (Penang)",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
+    },
+    "4455270355": {
+      "status": "rejected_6",
+      "date": "2026-12-26",
+      "title": "Enterprise Solution Architect - Kuala Lumpur, Malaysia",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "layoff_flag": false
+    },
+    "4427705273": {
+      "status": "rejected_3",
+      "date": "2026-12-26",
+      "title": "Product Manager, Networking",
+      "source": "LinkedIn",
+      "employer_type": "IT Vendor/Consultancy/Agency",
+      "layoff_flag": false
     }
   },
   "matched_jobs": [
+    {
+      "id": "4497315420",
+      "source": "LinkedIn",
+      "employer_type": "Enterprise Internal IT",
+      "title": "Data Center Site Technical Lead",
+      "company": "Google",
+      "location": "Sungai Buloh, Selangor, Malaysia",
+      "posted_at": "13 hours ago",
+      "found_date": "2026-12-26",
+      "url": "https://www.linkedin.com/jobs/view/4497315420",
+      "score": 8,
+      "reason": "Google is an internal enterprise operating massive infrastructure, aligning well with the candidate's extensive experience leading operations, incident management, and automated service monitoring across large-scale environments.",
+      "bullets": [
+        "Directed operational workflows and asset tracking across massive enterprise environments, successfully scaling governance and automated monitoring for high-availability systems.",
+        "Established rigorous real-time monitoring and incident escalation frameworks that slashed SLA breaches by 93% year-over-year through proactive threshold alerts.",
+        "Engineered robust automation workflows using Python, PowerShell, and Grafana to eliminate manual system health checks and maintain strict audit readiness."
+      ]
+    },
     {
       "id": "4504203606",
       "source": "LinkedIn",
